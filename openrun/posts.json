@@ -1,172 +1,296 @@
 [
  {
   "date": "2026-12-07",
-  "permalink": "https://www.instagram.com/p/DgowQoUD4gH/",
+  "permalink": "https://www.instagram.com/p/DgpAIF6Dzs-/",
   "items": [
    {
-    "name": "최유리 콘서트: 머무름",
-    "when": "개막 12.12(토) ~ 12.13(일)",
-    "place": "올림픽공원 (티켓링크 라이브 아레나 (핸드볼경기장))",
+    "name": "스트레이키즈 RUN IT SEOUL SPECIAL 선예매",
+    "when": "[일정] 12.7(월) 19:00 ~ 1.2(토)",
+    "place": "고척스카이돔",
     "links": [
      {
-      "name": "NHN티켓링크",
-      "url": "http://www.ticketlink.co.kr/product/67410"
+      "name": "NOL티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26016788"
      },
      {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307883"
+      "name": "스타뉴스",
+      "url": "https://www.starnewskorea.com/en/music/2026/11/25/2026112513083562507"
      }
     ],
-    "end": "2026-12-13"
+    "end": "2027-01-02"
    },
    {
-    "name": "데이브레이크, 루시, 산보 연말 콘서트: WINTER CITY",
-    "when": "개막 12.12(토) ~ 12.13(일)",
-    "place": "성남아트센터 (오페라하우스)",
+    "name": "뮤지컬 〈모차르트!〉 1차 티켓 오픈",
+    "when": "[일정] 12.9(수) 11:00 ~ 3.14(일)",
+    "place": "예술의전당 오페라극장",
     "links": [
      {
-      "name": "NHN티켓링크",
-      "url": "https://www.ticketlink.co.kr/product/66511"
-     },
-     {
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1763946"
-     },
-     {
-      "name": "놀유니버스",
-      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26015467"
-     },
-     {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF305107"
+      "name": "NOL티켓",
+      "url": "https://nol.yanolja.com/ticket/products/26017078"
      }
     ],
-    "end": "2026-12-13"
+    "end": "2027-03-14"
    },
    {
-    "name": "진성 단독 토크콘서트: 진성쑈",
-    "when": "개막 12.12(토)",
-    "place": "안양아트센터 (관악홀)",
+    "name": "리센느 첫 단독 콘서트 선예매",
+    "when": "[일정] 12.10(목) 20:00 ~ 2.21(일)",
+    "place": "올림픽공원 올림픽홀",
     "links": [
      {
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1758064"
+      "name": "스포츠경향",
+      "url": "https://sports.khan.co.kr/en/article/202611232249007"
+     }
+    ],
+    "end": "2027-02-21"
+   },
+   {
+    "name": "샤넬 홀리데이 팝업",
+    "when": "[일정] 11.21(토) 11:00 ~ 12.31(목)",
+    "place": "성수이로7가길 9",
+    "links": [
+     {
+      "name": "W코리아",
+      "url": "https://www.wkorea.com/2026/11/21/%EC%A7%80%EA%B8%88-%EA%B0%80%EC%9E%A5-%EC%84%A4%EB%A0%88%EB%8A%94-%EA%B2%A8%EC%9A%B8-%EC%9E%A5%EC%86%8C-%EC%83%A4%EB%84%AC-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%8C%9D%EC%97%85/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "더현대 크리스마스 빌리지 (뉴욕)",
+    "when": "[일정] 11.10(화) 10:30 ~ 12.31(목)",
+    "place": "더현대 서울 5층 사운즈포레스트",
+    "links": [
+     {
+      "name": "비즈워치",
+      "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/09/0008"
      },
      {
-      "name": "놀유니버스",
-      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014868"
+      "name": "더파노라마",
+      "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "치이카와 클리닉 팝업 (2차 입장 시작)",
+    "when": "[일정] 11.27(금) 10:30 ~ 1.10(일)",
+    "place": "더현대 서울 5층 웨이브 서울",
+    "links": [
+     {
+      "name": "국제뉴스",
+      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761468"
      },
      {
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/60676"
+      "name": "톱스타뉴스",
+      "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
+     }
+    ],
+    "end": "2027-01-10"
+   },
+   {
+    "name": "신인감독 김연경2 팝업",
+    "when": "[일정] 12.5(토) 10:30 ~ 12.16(수)",
+    "place": "더현대 서울 5층 웨이브 서울",
+    "links": [
+     {
+      "name": "스포츠경향",
+      "url": "https://sports.khan.co.kr/article/202611201407003/"
      },
      {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF304910"
+      "name": "더파노라마",
+      "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351"
+     }
+    ],
+    "end": "2026-12-16"
+   },
+   {
+    "name": "슬램덩크 디 오리진 팝업",
+    "when": "[개막] 12.11(금) ~ 1.10(일)",
+    "place": "아이파크몰 용산점 6층 팝콘D스퀘어 대원뮤지엄",
+    "links": [
+     {
+      "name": "인벤 글로벌",
+      "url": "https://www.invenglobal.com/articles/29443/slam-dunk-the-origin-pop-up-opens-dec-11-in-yongsan"
+     },
+     {
+      "name": "팝가",
+      "url": "https://popga.co.kr/content/magazine/607"
+     }
+    ],
+    "end": "2027-01-10"
+   },
+   {
+    "name": "롯데타운 크리스마스 마켓",
+    "when": "[일정] 11.19(목) ~ 1.3(일)",
+    "place": "잠실 롯데월드몰 월드파크 잔디광장",
+    "links": [
+     {
+      "name": "비즈워치",
+      "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/19/0021"
+     },
+     {
+      "name": "GQ코리아",
+      "url": "https://gqkorea.co.kr/2026/11/26/%ec%97%b0%eb%a7%90-%eb%8d%b0%ec%9d%b4%ed%8a%b8-%ec%bd%94%ec%8a%a4-%ec%9c%84%ed%95%9c-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%eb%b9%8c%eb%a6%ac%ec%a7%80-5-%ec%98%88%ec%95%bd%c2%b7%ec%9b%a8/"
+     }
+    ],
+    "end": "2027-01-03"
+   },
+   {
+    "name": "W컨셉 연말 선물가게 'W기프트샵'",
+    "when": "[일정] 11.26(목) ~ 12.25(금)",
+    "place": "W한남 B1",
+    "links": [
+     {
+      "name": "월요신문",
+      "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321059"
+     }
+    ],
+    "end": "2026-12-25"
+   },
+   {
+    "name": "광화문 마켓",
+    "when": "[개막] 12.11(금) 17:30 ~ 1.10(일)",
+    "place": "광화문광장 남측·세종로공원",
+    "links": [
+     {
+      "name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020167"
+     },
+     {
+      "name": "팝가",
+      "url": "https://popga.co.kr/content/magazine/629"
+     }
+    ],
+    "end": "2027-01-10"
+   },
+   {
+    "name": "서울빛초롱축제",
+    "when": "[개막] 12.11(금) 18:00 ~ 1.31(일)",
+    "place": "청계광장~삼일교 1.2km",
+    "links": [
+     {
+      "name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020167"
+     },
+     {
+      "name": "팝가",
+      "url": "https://popga.co.kr/content/magazine/629"
+     }
+    ],
+    "end": "2027-01-31"
+   },
+   {
+    "name": "서울윈터페스티벌 통합 개막식",
+    "when": "[개막] 12.12(토) 18:00",
+    "place": "광화문광장",
+    "links": [
+     {
+      "name": "내 손안에 서울",
+      "url": "https://mediahub.seoul.go.kr/archives/2020167"
      }
     ],
     "end": "2026-12-12"
    },
    {
-    "name": "김장훈 전국투어 콘서트: 원맨쇼",
-    "when": "개막 12.13(일)",
-    "place": "고양어울림누리 (어울림극장)",
+    "name": "신세계스퀘어 크리스마스 미디어파사드",
+    "when": "[일정] 11.6(금) 17:00 ~ 1.31(일)",
+    "place": "신세계백화점 본점 외벽",
     "links": [
      {
-      "name": "NHN티켓링크",
-      "url": "http://www.ticketlink.co.kr/product/66006"
+      "name": "서울신문",
+      "url": "https://m.seoul.co.kr/news/economy/2026/11/06/20261106032003"
+     }
+    ],
+    "end": "2027-01-31"
+   },
+   {
+    "name": "이케아 팝업 (수납·정리)",
+    "when": "[일정] 11.24(화) ~ 5.23(일)",
+    "place": "현대백화점 판교점 5층",
+    "links": [
+     {
+      "name": "MTN",
+      "url": "https://news.mtn.co.kr/article/2026112412383695880"
+     }
+    ],
+    "end": "2027-05-23"
+   },
+   {
+    "name": "마샬 팝업 (국내 첫 팝업)",
+    "when": "[일정] 12.4(금) ~ 12.15(화)",
+    "place": "타임빌라스 수원",
+    "links": [
+     {
+      "name": "글로벌뉴스통신",
+      "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=506244"
+     }
+    ],
+    "end": "2026-12-15"
+   },
+   {
+    "name": "블랭킷도넛 갤러리아 팝업",
+    "when": "[마감 임박] 11.27(금) ~ 12.10(목)",
+    "place": "갤러리아 명품관 B1 식품관",
+    "links": [
+     {
+      "name": "공감신문",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=887198"
+     }
+    ],
+    "end": "2026-12-10"
+   },
+   {
+    "name": "비자비 Everyday Uniform 팝업",
+    "when": "[마감 임박] 12.4(금) ~ 12.10(목)",
+    "place": "현대백화점 압구정본점 B2",
+    "links": [
+     {
+      "name": "패션비즈",
+      "url": "https://fashionbiz.co.kr/article/231578"
      },
      {
-      "name": "고양어울림누리(고양문화재단)",
-      "url": "http://www.artgy.or.kr/PF/PF0201V.aspx?showid=0000008467"
-     },
+      "name": "PAP매거진",
+      "url": "https://www.pap-magazine.com/article/vis-a-vis-everyday-uniform-popup-hyundai-apgujeong"
+     }
+    ],
+    "end": "2026-12-10"
+   },
+   {
+    "name": "하이브 시즌그리팅 팝업 '홀리데이 하우스'",
+    "when": "[마감 임박] 12.3(목) ~ 12.13(일)",
+    "place": "더현대 서울 B1",
+    "links": [
      {
-      "name": "나눔티켓",
-      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14180"
-     },
-     {
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1748818"
-     },
-     {
-      "name": "놀유니버스",
-      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26014108"
-     },
-     {
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61088"
-     },
-     {
-      "name": "클립서비스주식회사",
-      "url": "https://ticket.clipservice.co.kr/Clipservice/Ticket/ShowDetail?playNum=79553"
-     },
-     {
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7555"
-     },
-     {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302474"
+      "name": "스포츠경향",
+      "url": "https://sports.khan.co.kr/en/article/202611281200007"
      }
     ],
     "end": "2026-12-13"
    },
    {
-    "name": "꽃의 비밀",
-    "when": "개막 12.11(금) ~ 2.14(일)",
-    "place": "예스24 스테이지(구. DCF대명문화공장) (2관)",
+    "name": "TXT 뿔바투 '쿠키 하우스' 팝업",
+    "when": "[마감 임박] 12.4(금) ~ 12.13(일)",
+    "place": "신세계백화점 강남점 B1 이벤트홀",
     "links": [
      {
-      "name": "나눔티켓",
-      "url": "https://www.nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14217"
+      "name": "헤럴드경제",
+      "url": "https://mbiz.heraldcorp.com/article/10958738"
      },
      {
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1722039"
-     },
-     {
-      "name": "놀유니버스",
-      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26016708"
-     },
-     {
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61227"
-     },
-     {
-      "name": "카카오톡예약하기",
-      "url": "https://booking.kakao.com/detail/ticket/919837"
-     },
-     {
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7589"
-     },
-     {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF307088"
+      "name": "딜사이트",
+      "url": "https://news.dealsitetv.com/articles/179643"
      }
     ],
-    "end": "2027-02-14"
+    "end": "2026-12-13"
    },
    {
-    "name": "파리나무 십자가 소년합창단 특별 초청공연",
-    "when": "개막 12.13(일)",
-    "place": "수원SK아트리움 (대공연장)",
+    "name": "뮷즈 '안녕하길' 팝업",
+    "when": "[마감 임박] 12.5(토) ~ 12.13(일)",
+    "place": "더현대 서울 5층 에픽서울",
     "links": [
      {
-      "name": "나눔티켓",
-      "url": "https://nanumticket.or.kr/pe/detail.html?p_marking=&p_new=&start2=0&page_no2=1&p_idx=14206"
-     },
-     {
-      "name": "놀유니버스",
-      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013923"
-     },
-     {
-      "name": "타임티켓",
-      "url": "https://timeticket.co.kr/product/7586"
-     },
-     {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF302323"
+      "name": "파이낸셜뉴스",
+      "url": "https://www.fnnews.com/news/202612041505509464"
      }
     ],
     "end": "2026-12-13"
