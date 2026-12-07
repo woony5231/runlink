@@ -1,0 +1,7 @@
+{"week_start": "2026-12-08", "week_end": "2026-12-14", "items": [
+ {"type": "reserve", "name": "치이카와 클리닉 팝업 2차 예약", "date": "2026-12-07", "time": "14:00", "place": "더현대 서울 5층 웨이브서울", "area": "서울 영등포", "how": "100% 사전예약 (팝콘D플레이) · 입장 12.11~1.10", "sources": [{"name": "더파노라마", "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351"}], "verified": true},
+ {"type": "open", "name": "서울빛초롱축제", "date": "2026-12-11", "end": "2027-01-31", "place": "청계천 일대 (청계광장 출발)", "area": "서울 중구", "how": "무료", "sources": [{"name": "팝가 매거진", "url": "https://popga.co.kr/content/magazine/611"}], "verified": true},
+ {"type": "open", "name": "광화문 마켓", "date": "2026-12-11", "end": "2027-01-10", "place": "광화문광장·세종로공원", "area": "서울 종로", "how": "무료", "sources": [{"name": "팝가 매거진", "url": "https://popga.co.kr/content/magazine/611"}], "verified": true},
+ {"type": "closing", "name": "뮷즈(MU:DS) 국립박물관 상품 팝업", "date": "2026-12-13", "place": "더현대 서울 5층 에픽서울", "area": "서울 영등포", "sources": [{"name": "뉴스1", "url": "https://m.news.nate.com/view/20261206n07502"}], "verified": true},
+ {"type": "open", "name": "가나디 우체국 팝업", "date": "2026-12-15", "end": "2026-12-31", "place": "더현대 서울 지하 1층", "area": "서울 영등포", "sources": [{"name": "팝가 매거진", "url": "https://popga.co.kr/content/magazine/609"}], "verified": false}
+]}
