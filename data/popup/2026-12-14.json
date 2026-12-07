@@ -1,7 +1,7 @@
 {
  "week_start": "2026-12-14",
  "week_end": "2026-12-20",
- "generated_at": "2026-12-07T17:10:16+09:00",
+ "generated_at": "2026-12-07T18:30:00+09:00",
  "items": [
   {
    "type": "ongoing",
@@ -13,16 +13,23 @@
    "area": "서울 중구",
    "region": "명동·종로",
    "how": "무료, 매일 17시~자정",
+   "offline_only": null,
    "benefit": "",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
-     "name": "서울신문",
-     "url": "https://m.seoul.co.kr/news/economy/2026/11/06/20261106032003"
+     "name": "키즈맘",
+     "url": "https://www.kizmom.com/news/articleView.html?idxno=113779",
+     "date": "2026-11-05"
+    },
+    {
+     "name": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2652478",
+     "date": "2026-11-25"
     }
    ],
-   "verified": true
+   "verified": false
   },
   {
    "type": "ongoing",
@@ -34,17 +41,94 @@
    "area": "서울 영등포",
    "region": "여의도",
    "how": "무료, 더현대Hi 앱 사전예약 또는 현장 대기",
+   "offline_only": null,
    "benefit": "",
-   "tip": "12/18 휴무, 현장 대기는 2~4층 QR로 등록",
+   "tip": "12/18 휴무, 현장 대기는 2~4층 QR 등록",
    "brand_ig": "",
    "sources": [
     {
      "name": "비즈워치",
-     "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/09/0008"
+     "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/09/0008",
+     "date": "2026-11-09"
     },
     {
      "name": "더파노라마",
-     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351"
+     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351",
+     "date": "2026-11-25"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "ongoing",
+   "name": "스타필드 고양 '별빛 소원숲'",
+   "date": "2026-11-13",
+   "time": "",
+   "end": "2026-12-27",
+   "place": "스타필드 고양 (트리 100개·8m 트리)",
+   "area": "경기 고양",
+   "region": "경기",
+   "how": "무료, 현장 방문",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "넥스트데일리",
+     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "ongoing",
+   "name": "스타필드 수원 '골든 크리스마스'",
+   "date": "2026-11-13",
+   "time": "",
+   "end": "2027-01-31",
+   "place": "스타필드 수원 별마당도서관·그랜드 아트리움",
+   "area": "경기 수원",
+   "region": "경기",
+   "how": "무료, 현장 방문",
+   "offline_only": null,
+   "benefit": "팝업북 100종 전시, 9m 골드 트리(아트리움은 12/31까지)",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "넥스트데일리",
+     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "ongoing",
+   "name": "KFC 닥터 둠 테마 매장",
+   "date": "2026-11-17",
+   "time": "",
+   "end": "2026-12-27",
+   "place": "KFC 건대입구역점",
+   "area": "서울 광진",
+   "region": "성수",
+   "how": "현장 방문, 미션 참여 (앱 가입·협업 메뉴 구매 인증 시 가챠)",
+   "offline_only": false,
+   "benefit": "마블 공식 굿즈 10종 전시",
+   "tip": "협업 버거 2주 만에 30만 개 판매",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "MTN",
+     "url": "https://news.mtn.co.kr/article/2026111713403852429",
+     "date": "2026-11-17"
+    },
+    {
+     "name": "세계일보",
+     "url": "https://www.segye.com/newsView/20261206502493",
+     "date": "2026-12-06"
     }
    ],
    "verified": true
@@ -53,44 +137,100 @@
    "type": "ongoing",
    "name": "롯데타운 크리스마스 마켓",
    "date": "2026-11-19",
-   "time": "",
+   "time": "11:30",
    "end": "2027-01-03",
-   "place": "잠실 롯데월드몰 월드파크 잔디광장",
+   "place": "잠실 롯데월드타워 월드파크 잔디광장",
    "area": "서울 송파",
    "region": "잠실·강남",
-   "how": "무료 입장권 롯데백화점몰 앱 예약, 당일 입장도 가능",
+   "how": "무료 입장권 사전예약 또는 현장 대기, 패스트패스 유료",
+   "offline_only": null,
    "benefit": "",
    "tip": "주말 입장권 30분 만에 매진, 매일 18~21시 정각 크리스마스 타임 쇼",
    "brand_ig": "",
    "sources": [
     {
      "name": "비즈워치",
-     "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/19/0021"
+     "url": "https://news.bizwatch.co.kr/article/consumer/2026/11/19/0021",
+     "date": "2026-11-19"
     },
     {
      "name": "GQ코리아",
-     "url": "https://gqkorea.co.kr/2026/11/26/%ec%97%b0%eb%a7%90-%eb%8d%b0%ec%9d%b4%ed%8a%b8-%ec%bd%94%ec%8a%a4-%ec%9c%84%ed%95%9c-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%eb%b9%8c%eb%a6%ac%ec%a7%80-5-%ec%98%88%ec%95%bd%c2%b7%ec%9b%a8/"
+     "url": "https://www.gqkorea.co.kr/2026/11/26/%EC%97%B0%EB%A7%90-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%BD%94%EC%8A%A4-%EC%9C%84%ED%95%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%B9%8C%EB%A6%AC%EC%A7%80-5-%EC%98%88%EC%95%BD%C2%B7%EC%9B%A8",
+     "date": "2026-11-26"
     }
    ],
    "verified": true
   },
   {
    "type": "ongoing",
+   "name": "스타필드 하남 '크리스마스 팩토리' (레고)",
+   "date": "2026-11-19",
+   "time": "",
+   "end": "2027-01-17",
+   "place": "스타필드 하남 (9m 트리, 레고 공장 콘셉트)",
+   "area": "경기 하남",
+   "region": "경기",
+   "how": "무료, 현장 방문",
+   "offline_only": null,
+   "benefit": "스탬프 투어 완료 시 경품 응모",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "넥스트데일리",
+     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047",
+     "date": "2026-11-18"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "ongoing",
+   "name": "SKT '화이트 보물트리' 전시",
+   "date": "2026-11-21",
+   "time": "",
+   "end": "2027-01-24",
+   "place": "T팩토리 성수 마당 (연무장15길 11)",
+   "area": "서울 성동",
+   "region": "성수",
+   "how": "현장 방문",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "위픽레터 (팝업 정리)",
+     "url": "https://letter.wepick.kr/post/26916",
+     "date": "2026-12-03"
+    },
+    {
+     "name": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=785829",
+     "date": "2026-11-30"
+    }
+   ],
+   "verified": false
+  },
+  {
+   "type": "ongoing",
    "name": "샤넬 홀리데이 팝업",
    "date": "2026-11-21",
-   "time": "11:00",
+   "time": "",
    "end": "2026-12-31",
    "place": "성수이로7가길 9",
    "area": "서울 성동",
    "region": "성수",
-   "how": "사전예약 (예약 사이트·카카오 채널) + 현장 방문",
+   "how": "사전예약 + 현장 방문",
+   "offline_only": null,
    "benefit": "N°5 홀리데이 한정 에디션 판매",
    "tip": "입장 마감 19:30",
    "brand_ig": "",
    "sources": [
     {
      "name": "W코리아",
-     "url": "https://www.wkorea.com/2026/11/21/%EC%A7%80%EA%B8%88-%EA%B0%80%EC%9E%A5-%EC%84%A4%EB%A0%88%EB%8A%94-%EA%B2%A8%EC%9A%B8-%EC%9E%A5%EC%86%8C-%EC%83%A4%EB%84%AC-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%8C%9D%EC%97%85/"
+     "url": "https://www.wkorea.com/2026/11/21/%EC%A7%80%EA%B8%88-%EA%B0%80%EC%9E%A5-%EC%84%A4%EB%A0%88%EB%8A%94-%EA%B2%A8%EC%9A%B8-%EC%9E%A5%EC%86%8C-%EC%83%A4%EB%84%AC-%ED%99%80%EB%A6%AC%EB%8D%B0%EC%9D%B4-%ED%8C%9D%EC%97%85/",
+     "date": "2026-11-21"
     }
    ],
    "verified": true
@@ -105,13 +245,20 @@
    "area": "경기 성남",
    "region": "경기",
    "how": "현장 방문",
+   "offline_only": null,
    "benefit": "2만 원 이상 구매 선착순 2만 명 10% 할인 쿠폰북",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
+     "name": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261124001155",
+     "date": "2026-11-24"
+    },
+    {
      "name": "MTN",
-     "url": "https://news.mtn.co.kr/article/2026112412383695880"
+     "url": "https://news.mtn.co.kr/article/2026112412383695880",
+     "date": "2026-11-24"
     }
    ],
    "verified": true
@@ -120,19 +267,26 @@
    "type": "ongoing",
    "name": "산리오캐릭터즈 물음표 상점",
    "date": "2026-11-25",
-   "time": "10:30",
+   "time": "",
    "end": "2026-12-27",
    "place": "아이파크몰 용산점 6층 리빙파크",
    "area": "서울 용산",
    "region": "용산",
-   "how": "평일 현장 예약, 금~일 사전·현장 예약 병행",
+   "how": "평일 현장 예약, 금~일 사전·현장 예약",
+   "offline_only": null,
    "benefit": "입장 시 크리스마스 머리띠",
    "tip": "현장 접수 9:30부터",
    "brand_ig": "",
    "sources": [
     {
-     "name": "팝가",
-     "url": "https://popga.co.kr/content/magazine/619"
+     "name": "뉴스1",
+     "url": "https://www.news1.kr/industry/distribution/6352756",
+     "date": "2026-11-13"
+    },
+    {
+     "name": "팝가 (팝업 정리)",
+     "url": "https://popga.co.kr/content/magazine/619",
+     "date": "2026-11-25"
     }
    ],
    "verified": false
@@ -147,38 +301,89 @@
    "area": "서울 용산",
    "region": "압구정·한남",
    "how": "현장 방문",
-   "benefit": "20만 원 이상 구매 시 캔들 (한정), 아이헤이트먼데이 협업 양말 단독",
+   "offline_only": null,
+   "benefit": "20만 원 이상 구매 시 캔들(한정)",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "월요신문",
-     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321059"
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321059",
+     "date": "2026-11-25"
     }
    ],
    "verified": true
   },
   {
    "type": "ongoing",
-   "name": "치이카와 클리닉 팝업 (2차 입장)",
+   "name": "응메네코 베이커리 팝업",
+   "date": "2026-11-27",
+   "time": "",
+   "end": "2026-12-25",
+   "place": "성수 연무장길 29-9 1층",
+   "area": "서울 성동",
+   "region": "성수",
+   "how": "현장 방문",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "위픽레터 (팝업 정리)",
+     "url": "https://letter.wepick.kr/post/26916",
+     "date": "2026-12-03"
+    }
+   ],
+   "verified": false
+  },
+  {
+   "type": "ongoing",
+   "name": "치이카와 클리닉 팝업",
    "date": "2026-11-27",
    "time": "10:30",
    "end": "2027-01-10",
    "place": "더현대 서울 5층 웨이브 서울",
    "area": "서울 영등포",
    "region": "여의도",
-   "how": "100% 사전예약 (팝콘D플레이), 현장 입장 원칙적 불가",
+   "how": "팝콘D플레이 사전예약만 (현장 대기 없음, 1인 1매)",
+   "offline_only": null,
    "benefit": "",
-   "tip": "1차 예약 때 대기 7만 명 넘게 몰림, 1인 1매·14세 이상",
+   "tip": "같은 품목 1인 1개, 캡슐토이 1인 2회, 1차 예약은 오픈 9분 전 연기됨",
    "brand_ig": "",
    "sources": [
     {
      "name": "국제뉴스",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761468"
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3761468",
+     "date": "2026-11-24"
     },
     {
      "name": "톱스타뉴스",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295144"
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295144",
+     "date": "2026-12-07"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "ongoing",
+   "name": "농가의하루 팝업",
+   "date": "2026-12-01",
+   "time": "",
+   "end": "2027-03-02",
+   "place": "스타필드 수원",
+   "area": "경기 수원",
+   "region": "경기",
+   "how": "현장 방문",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "공감신문",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=887694",
+     "date": "2026-11-30"
     }
    ],
    "verified": true
@@ -193,13 +398,66 @@
    "area": "서울 용산",
    "region": "용산",
    "how": "현장 방문",
+   "offline_only": null,
    "benefit": "초대장 지참·팔로우 시 랜덤 키링 (하루 100개)",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
-     "name": "팝가",
-     "url": "https://popga.co.kr/content/magazine/607"
+     "name": "팝가 (팝업 정리)",
+     "url": "https://popga.co.kr/content/magazine/607",
+     "date": "2026-12-01"
+    }
+   ],
+   "verified": false
+  },
+  {
+   "type": "ongoing",
+   "name": "맘스터치 X 블루 아카이브 크리스마스 세트",
+   "date": "2026-12-01",
+   "time": "",
+   "end": "2026-12-27",
+   "place": "전국 맘스터치 (DDP점·홍대입구역점·명동점 등 특별 매장)",
+   "area": "전국",
+   "region": "전국 매장",
+   "how": "매장·자사 앱·배달앱 판매",
+   "offline_only": false,
+   "benefit": "세트마다 포토카드 4종 중 1장 랜덤",
+   "tip": "굿즈 한정 수량, 매장 재고 소진 시 조기 종료",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "인더스트리뉴스",
+     "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548",
+     "date": "2026-12-01"
+    },
+    {
+     "name": "한국면세뉴스",
+     "url": "https://www.kdfnews.com/news/articleView.html?idxno=191679",
+     "date": "2026-12-01"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "ongoing",
+   "name": "베리시 X 헬로키티 팝업",
+   "date": "2026-12-01",
+   "time": "",
+   "end": "2026-12-31",
+   "place": "베리시 성수 플래그십 (연무장길 36)",
+   "area": "서울 성동",
+   "region": "성수",
+   "how": "현장 방문",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "위픽레터 (팝업 정리)",
+     "url": "https://letter.wepick.kr/post/26916",
+     "date": "2026-12-03"
     }
    ],
    "verified": false
@@ -214,13 +472,38 @@
    "area": "서울 성동",
    "region": "성수",
    "how": "현장 방문",
-   "benefit": "팝업 한정 시그니처 백 2종",
+   "offline_only": null,
+   "benefit": "",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
-     "name": "위픽",
-     "url": "https://letter.wepick.kr/post/26916"
+     "name": "위픽레터 (팝업 정리)",
+     "url": "https://letter.wepick.kr/post/26916",
+     "date": "2026-12-03"
+    }
+   ],
+   "verified": false
+  },
+  {
+   "type": "ongoing",
+   "name": "기묘한 이야기 10주년 팝업",
+   "date": "2026-12-04",
+   "time": "",
+   "end": "2027-02-01",
+   "place": "렉트 커먼즈 성수 (연무장5길 9-16)",
+   "area": "서울 성동",
+   "region": "성수",
+   "how": "1층 자유 입장, 2층 사전예약 또는 현장 대기",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "팬플러스 (커뮤니티)",
+     "url": "https://fanplus.co.kr/en-US/community/misc/138850299",
+     "date": "2026-12-04"
     }
    ],
    "verified": false
@@ -235,13 +518,15 @@
    "area": "경기 수원",
    "region": "경기",
    "how": "현장 방문",
-   "benefit": "전 품목 5% 할인, 구매 시 토트백·키링·코스터",
+   "offline_only": null,
+   "benefit": "",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
-     "name": "글로벌뉴스통신",
-     "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=506244"
+     "name": "글로벌뉴스에이전시",
+     "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=506244",
+     "date": "2026-11-22"
     }
    ],
    "verified": true
@@ -250,23 +535,26 @@
    "type": "closing",
    "name": "신인감독 김연경2 팝업",
    "date": "2026-12-05",
-   "time": "10:30",
+   "time": "",
    "end": "2026-12-16",
-   "place": "더현대 서울 5층 웨이브 서울",
+   "place": "더현대 서울 5층",
    "area": "서울 영등포",
    "region": "여의도",
    "how": "무료, 네이버 사전예약 또는 현장 대기",
-   "benefit": "원더독스 유니폼 구매 시 사인 포스터, 10만 원 이상 타포린백",
+   "offline_only": null,
+   "benefit": "원더독스 유니폼 구매 시 사인 포스터",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "스포츠경향",
-     "url": "https://sports.khan.co.kr/article/202611201407003/"
+     "url": "https://sports.khan.co.kr/article/202611201407003/",
+     "date": "2026-11-20"
     },
     {
      "name": "더파노라마",
-     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351"
+     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351",
+     "date": "2026-11-25"
     }
    ],
    "verified": true
@@ -275,19 +563,21 @@
    "type": "ongoing",
    "name": "주술회전 컬링 게임 팝업",
    "date": "2026-12-05",
-   "time": "11:00",
+   "time": "",
    "end": "2026-12-27",
-   "place": "AK플라자 홍대 4층",
+   "place": "AK플라자 홍대 4층 리미션",
    "area": "서울 마포",
    "region": "홍대·연남",
-   "how": "12/7부터 현장 입장",
+   "how": "12/7부터 예약 없이 현장 입장",
+   "offline_only": null,
    "benefit": "",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
-     "name": "나마네카드 블로그",
-     "url": "https://blog.namanecard.com/jujutsu-kaisen-culling-game-popup-walk-in-dec-7-ko/"
+     "name": "나마네 블로그",
+     "url": "https://blog.namanecard.com/jujutsu-kaisen-culling-game-popup-walk-in-dec-7-ko/",
+     "date": "2026-12-05"
     }
    ],
    "verified": false
@@ -298,46 +588,75 @@
    "date": "2026-12-06",
    "time": "",
    "end": "2026-12-28",
-   "place": "올리브영N 성수 1층",
+   "place": "올리브영N 성수 1층 (연무장7길 13)",
    "area": "서울 성동",
    "region": "성수",
    "how": "현장 방문",
-   "benefit": "럭키드로우, 구매 금액별 미니어처 스쿱 이벤트",
+   "offline_only": null,
+   "benefit": "럭키드로우, 스쿱 이벤트",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "노컷뉴스",
-     "url": "https://www.nocutnews.co.kr/news/6614093"
+     "url": "https://www.nocutnews.co.kr/news/6614093",
+     "date": "2026-11-29"
     },
     {
-     "name": "위픽",
-     "url": "https://letter.wepick.kr/post/26916"
+     "name": "위픽레터 (팝업 정리)",
+     "url": "https://letter.wepick.kr/post/26916",
+     "date": "2026-12-03"
     }
    ],
-   "verified": false
+   "verified": true
+  },
+  {
+   "type": "closing",
+   "name": "코리아보드게임즈 팝업",
+   "date": "2026-12-07",
+   "time": "",
+   "end": "2026-12-15",
+   "place": "롯데월드몰 1층 아트리움",
+   "area": "서울 송파",
+   "region": "잠실·강남",
+   "how": "현장 방문",
+   "offline_only": null,
+   "benefit": "구매 금액별 2027 다이어리 캘린더·원카드 증정, 리프트바운드 2세트 12/11부터",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "디지털데일리",
+     "url": "https://www.ddaily.co.kr/page/view/2026120709252038626",
+     "date": "2026-12-07"
+    },
+    {
+     "name": "테넌트뉴스",
+     "url": "https://tnnews.co.kr/archives/301332",
+     "date": "2026-12-07"
+    }
+   ],
+   "verified": true
   },
   {
    "type": "ongoing",
    "name": "광화문 마켓",
    "date": "2026-12-11",
-   "time": "17:30",
+   "time": "",
    "end": "2027-01-10",
-   "place": "광화문광장 남측·세종로공원",
+   "place": "광화문광장 남측~세종로공원",
    "area": "서울 종로",
    "region": "명동·종로",
    "how": "무료",
+   "offline_only": null,
    "benefit": "",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "내 손안에 서울",
-     "url": "https://mediahub.seoul.go.kr/archives/2020167"
-    },
-    {
-     "name": "팝가",
-     "url": "https://popga.co.kr/content/magazine/629"
+     "url": "https://mediahub.seoul.go.kr/archives/2020167",
+     "date": "2026-11-25"
     }
    ],
    "verified": true
@@ -348,21 +667,19 @@
    "date": "2026-12-11",
    "time": "18:00",
    "end": "2027-01-31",
-   "place": "청계광장~삼일교 1.2km",
+   "place": "청계광장~삼일교 청계천 1.2km",
    "area": "서울 중구·종로",
    "region": "명동·종로",
-   "how": "무료, 매일 18~23시",
-   "benefit": "포켓몬·쿠키런 협업 조형물",
+   "how": "무료",
+   "offline_only": null,
+   "benefit": "",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "내 손안에 서울",
-     "url": "https://mediahub.seoul.go.kr/archives/2020167"
-    },
-    {
-     "name": "팝가",
-     "url": "https://popga.co.kr/content/magazine/629"
+     "url": "https://mediahub.seoul.go.kr/archives/2020167",
+     "date": "2026-11-25"
     }
    ],
    "verified": true
@@ -376,64 +693,62 @@
    "place": "아이파크몰 용산점 6층 팝콘D스퀘어 대원뮤지엄",
    "area": "서울 용산",
    "region": "용산",
-   "how": "네이버 예약자 우선 입장 (12/31까지), 1월은 현장 대기",
+   "how": "12/31까지 네이버 예약자 우선 입장, 1월은 현장 대기",
+   "offline_only": null,
    "benefit": "한국 한정 굿즈 65종",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "인벤 글로벌",
-     "url": "https://www.invenglobal.com/articles/29443/slam-dunk-the-origin-pop-up-opens-dec-11-in-yongsan"
-    },
-    {
-     "name": "팝가",
-     "url": "https://popga.co.kr/content/magazine/607"
+     "url": "https://www.invenglobal.com/articles/29443/slam-dunk-the-origin-pop-up-opens-dec-11-in-yongsan",
+     "date": "2026-12-03"
     }
    ],
    "verified": true
   },
   {
    "type": "reserve",
-   "name": "서울광장 스케이트장 다음 주 회차 예약",
+   "name": "서울광장 스케이트장 첫 주 이용 예약",
    "date": "2026-12-14",
    "time": "10:00",
    "end": "2027-02-09",
    "place": "서울광장",
    "area": "서울 중구",
    "region": "명동·종로",
-   "how": "네이버 예약 (매주 월 10시에 다음 주 회차 오픈)",
-   "benefit": "1시간 1,000원 (스케이트·헬멧·무릎보호대 포함)",
-   "tip": "회차당 온라인 300명·현장 300명",
+   "how": "네이버 예약 (매주 월 10시에 다음 주 이용분 오픈)",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "12/21~27 이용분 오픈",
    "brand_ig": "",
    "sources": [
     {
      "name": "내 손안에 서울",
-     "url": "https://mediahub.seoul.go.kr/archives/2020215"
+     "url": "https://mediahub.seoul.go.kr/archives/2020215",
+     "date": "2026-12-01"
     }
    ],
    "verified": true
   },
   {
    "type": "ticket",
-   "name": "이창섭 콘서트 서울 앙코르 선예매",
+   "name": "이창섭 앙코르 콘서트 'Onknown' 선예매",
    "date": "2026-12-14",
    "time": "20:00",
    "end": "2027-01-31",
    "place": "장충체육관",
    "area": "서울 중구",
    "region": "명동·종로",
-   "how": "NOL티켓 (팬클럽 선예매 14일, 일반 15일 20시)",
+   "how": "팬클럽 선예매 12/14 20시, 일반예매 12/15 20시",
+   "offline_only": null,
    "benefit": "",
-   "tip": "공연 1/30~31 2회",
+   "tip": "공연 1/30~31",
    "brand_ig": "",
    "sources": [
     {
-     "name": "톱스타뉴스",
-     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16295395"
-    },
-    {
      "name": "싱글리스트",
-     "url": "https://www.slist.kr/news/articleView.html?idxno=787818"
+     "url": "https://www.slist.kr/news/articleView.html?idxno=787818",
+     "date": "2026-12-07"
     }
    ],
    "verified": true
@@ -447,18 +762,21 @@
    "place": "더현대 서울 B1",
    "area": "서울 영등포",
    "region": "여의도",
-   "how": "사전예약·현장 예약 병행 (일정 추후 공지)",
-   "benefit": "가나디·고냥이 한정 굿즈",
+   "how": "사전·현장 예약 병행 (일정 추후 공지)",
+   "offline_only": null,
+   "benefit": "가나디 한정 굿즈",
    "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "더파노라마",
-     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351"
+     "url": "https://www.ftimes.kr/news/articleView.html?idxno=41351",
+     "date": "2026-11-25"
     },
     {
-     "name": "팝가",
-     "url": "https://popga.co.kr/content/magazine/609"
+     "name": "팝가 (팝업 정리)",
+     "url": "https://popga.co.kr/content/magazine/609",
+     "date": "2026-12-01"
     }
    ],
    "verified": true
@@ -469,17 +787,42 @@
    "date": "2026-12-16",
    "time": "20:00",
    "end": "2027-01-31",
-   "place": "KSPO DOME (올림픽공원)",
+   "place": "올림픽공원 KSPO DOME",
    "area": "서울 송파",
    "region": "잠실·강남",
-   "how": "멜론티켓 (팬클럽 16일 국내·17일 글로벌, 일반 18일 20시)",
+   "how": "멜론티켓 팬클럽 선예매 12/16 20시(인증 12/16 23:59까지), 일반예매 12/18 20시",
+   "offline_only": null,
    "benefit": "",
-   "tip": "공연 1/29~31 3회",
+   "tip": "공연 1/29~31",
    "brand_ig": "",
    "sources": [
     {
      "name": "멜론티켓 공지",
-     "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340"
+     "url": "https://ticket.melon.com/csoon/detail.htm?csoonId=13340",
+     "date": "2026-11-19"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "open",
+   "name": "ChatGPT 팝업 '닷생본부' (국내 첫 팝업)",
+   "date": "2026-12-17",
+   "time": "11:00",
+   "end": "2026-12-20",
+   "place": "성수 쎈느",
+   "area": "서울 성동",
+   "region": "성수",
+   "how": "네이버 지도 사전예약 (1인 1회), 현장 선착순 등록",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "나흘만 운영",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "벤처스퀘어",
+     "url": "https://www.venturesquare.net/1134534",
+     "date": "2026-12-07"
     }
    ],
    "verified": true
@@ -488,40 +831,26 @@
    "type": "open",
    "name": "해리포터 호그와트 특별전",
    "date": "2026-12-17",
-   "time": "10:00",
-   "end": "",
+   "time": "",
+   "end": "2027-01-31",
    "place": "더서울라이티움 (갤러리아포레 B2)",
    "area": "서울 성동",
    "region": "성수",
-   "how": "유료 (NOL티켓·카카오 예약, 정가 35,000원)",
+   "how": "유료, NOL티켓 예매",
+   "offline_only": null,
    "benefit": "",
-   "tip": "시간당 입장 인원 제한, 대기 가능",
+   "tip": "",
    "brand_ig": "",
    "sources": [
     {
-     "name": "NOL티켓",
-     "url": "https://nol.yanolja.com/ticket/products/26015306"
-    }
-   ],
-   "verified": true
-  },
-  {
-   "type": "open",
-   "name": "챗GPT 팝업 '닷생본부' (국내 첫 팝업)",
-   "date": "2026-12-17",
-   "time": "11:00",
-   "end": "2026-12-20",
-   "place": "쎈느(Cenne) 성수",
-   "area": "서울 성동",
-   "region": "성수",
-   "how": "네이버 지도 예약(12/7 오픈), 미예약자 현장 선착순",
-   "benefit": "방문 후 캡슐토이 이벤트, 닷 캐릭터 포토존",
-   "tip": "18~20일 크리에이터 토크 하루 2회",
-   "brand_ig": "",
-   "sources": [
+     "name": "NOL티켓 상품 페이지",
+     "url": "https://nol.yanolja.com/ticket/products/26015306",
+     "date": "2026-12-07"
+    },
     {
-     "name": "벤처스퀘어",
-     "url": "https://www.venturesquare.net/1134534"
+     "name": "싱글리스트",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=785829",
+     "date": "2026-11-30"
     }
    ],
    "verified": true
@@ -530,23 +859,49 @@
    "type": "open",
    "name": "서울광장 스케이트장 개장",
    "date": "2026-12-18",
-   "time": "10:00",
+   "time": "",
    "end": "2027-02-09",
    "place": "서울광장",
    "area": "서울 중구",
    "region": "명동·종로",
-   "how": "네이버 예약 + 현장 발권, 1시간 1,000원",
-   "benefit": "개장 첫날 무료",
-   "tip": "금·토는 밤 12시 30분까지 운영",
+   "how": "네이버 예약",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
    "brand_ig": "",
    "sources": [
     {
      "name": "내 손안에 서울",
-     "url": "https://mediahub.seoul.go.kr/archives/2020215"
+     "url": "https://mediahub.seoul.go.kr/archives/2020215",
+     "date": "2026-12-01"
     },
     {
-     "name": "내 손안에 서울 (윈터페스티벌)",
-     "url": "https://mediahub.seoul.go.kr/archives/2020167"
+     "name": "내 손안에 서울",
+     "url": "https://mediahub.seoul.go.kr/archives/2020167",
+     "date": "2026-11-25"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "type": "open",
+   "name": "스타필드 하남 BYD 인터랙티브 트리 팝업",
+   "date": "2026-12-18",
+   "time": "",
+   "end": "2026-12-27",
+   "place": "스타필드 하남 미디어타워 앞",
+   "area": "경기 하남",
+   "region": "경기",
+   "how": "현장 방문",
+   "offline_only": null,
+   "benefit": "",
+   "tip": "",
+   "brand_ig": "",
+   "sources": [
+    {
+     "name": "넥스트데일리",
+     "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047",
+     "date": "2026-11-18"
     }
    ],
    "verified": true
