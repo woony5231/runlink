@@ -1,7 +1,7 @@
 [
  {
   "date": "2026-12-07",
-  "permalink": "https://www.instagram.com/p/DgpAIF6Dzs-/",
+  "permalink": "https://www.instagram.com/p/Dgq0jyfEhrS/",
   "items": [
    {
     "name": "스트레이키즈 RUN IT SEOUL SPECIAL 선예매",
@@ -9,7 +9,7 @@
     "place": "고척스카이돔",
     "links": [
      {
-      "name": "NOL티켓",
+      "name": "NOL티켓 상품 페이지",
       "url": "https://nol.yanolja.com/ticket/products/26016788"
      },
      {
@@ -25,7 +25,7 @@
     "place": "예술의전당 오페라극장",
     "links": [
      {
-      "name": "NOL티켓",
+      "name": "NOL티켓 상품 페이지",
       "url": "https://nol.yanolja.com/ticket/products/26017078"
      }
     ],
@@ -44,8 +44,24 @@
     "end": "2027-02-21"
    },
    {
+    "name": "KFC 닥터 둠 테마 매장",
+    "when": "[일정] 11.17(화) ~ 12.27(일)",
+    "place": "KFC 건대입구역점",
+    "links": [
+     {
+      "name": "MTN",
+      "url": "https://news.mtn.co.kr/article/2026111713403852429"
+     },
+     {
+      "name": "세계일보",
+      "url": "https://www.segye.com/newsView/20261206502493"
+     }
+    ],
+    "end": "2026-12-27"
+   },
+   {
     "name": "샤넬 홀리데이 팝업",
-    "when": "[일정] 11.21(토) 11:00 ~ 12.31(목)",
+    "when": "[일정] 11.21(토) ~ 12.31(목)",
     "place": "성수이로7가길 9",
     "links": [
      {
@@ -54,6 +70,22 @@
      }
     ],
     "end": "2026-12-31"
+   },
+   {
+    "name": "올리브영 어워즈 팝업",
+    "when": "[일정] 12.6(일) ~ 12.28(월)",
+    "place": "올리브영N 성수 1층 (연무장7길 13)",
+    "links": [
+     {
+      "name": "노컷뉴스",
+      "url": "https://www.nocutnews.co.kr/news/6614093"
+     },
+     {
+      "name": "위픽레터 (팝업 정리)",
+      "url": "https://letter.wepick.kr/post/26916"
+     }
+    ],
+    "end": "2026-12-28"
    },
    {
     "name": "더현대 크리스마스 빌리지 (뉴욕)",
@@ -72,7 +104,7 @@
     "end": "2026-12-31"
    },
    {
-    "name": "치이카와 클리닉 팝업 (2차 입장 시작)",
+    "name": "치이카와 클리닉 팝업",
     "when": "[일정] 11.27(금) 10:30 ~ 1.10(일)",
     "place": "더현대 서울 5층 웨이브 서울",
     "links": [
@@ -89,8 +121,8 @@
    },
    {
     "name": "신인감독 김연경2 팝업",
-    "when": "[일정] 12.5(토) 10:30 ~ 12.16(수)",
-    "place": "더현대 서울 5층 웨이브 서울",
+    "when": "[일정] 12.5(토) ~ 12.16(수)",
+    "place": "더현대 서울 5층",
     "links": [
      {
       "name": "스포츠경향",
@@ -111,18 +143,14 @@
      {
       "name": "인벤 글로벌",
       "url": "https://www.invenglobal.com/articles/29443/slam-dunk-the-origin-pop-up-opens-dec-11-in-yongsan"
-     },
-     {
-      "name": "팝가",
-      "url": "https://popga.co.kr/content/magazine/607"
      }
     ],
     "end": "2027-01-10"
    },
    {
     "name": "롯데타운 크리스마스 마켓",
-    "when": "[일정] 11.19(목) ~ 1.3(일)",
-    "place": "잠실 롯데월드몰 월드파크 잔디광장",
+    "when": "[일정] 11.19(목) 11:30 ~ 1.3(일)",
+    "place": "잠실 롯데월드타워 월드파크 잔디광장",
     "links": [
      {
       "name": "비즈워치",
@@ -130,10 +158,26 @@
      },
      {
       "name": "GQ코리아",
-      "url": "https://gqkorea.co.kr/2026/11/26/%ec%97%b0%eb%a7%90-%eb%8d%b0%ec%9d%b4%ed%8a%b8-%ec%bd%94%ec%8a%a4-%ec%9c%84%ed%95%9c-%ed%81%ac%eb%a6%ac%ec%8a%a4%eb%a7%88%ec%8a%a4-%eb%b9%8c%eb%a6%ac%ec%a7%80-5-%ec%98%88%ec%95%bd%c2%b7%ec%9b%a8/"
+      "url": "https://www.gqkorea.co.kr/2026/11/26/%EC%97%B0%EB%A7%90-%EB%8D%B0%EC%9D%B4%ED%8A%B8-%EC%BD%94%EC%8A%A4-%EC%9C%84%ED%95%9C-%ED%81%AC%EB%A6%AC%EC%8A%A4%EB%A7%88%EC%8A%A4-%EB%B9%8C%EB%A6%AC%EC%A7%80-5-%EC%98%88%EC%95%BD%C2%B7%EC%9B%A8"
      }
     ],
     "end": "2027-01-03"
+   },
+   {
+    "name": "코리아보드게임즈 팝업",
+    "when": "[일정] 12.7(월) ~ 12.15(화)",
+    "place": "롯데월드몰 1층 아트리움",
+    "links": [
+     {
+      "name": "디지털데일리",
+      "url": "https://www.ddaily.co.kr/page/view/2026120709252038626"
+     },
+     {
+      "name": "테넌트뉴스",
+      "url": "https://tnnews.co.kr/archives/301332"
+     }
+    ],
+    "end": "2026-12-15"
    },
    {
     "name": "W컨셉 연말 선물가게 'W기프트샵'",
@@ -149,16 +193,12 @@
    },
    {
     "name": "광화문 마켓",
-    "when": "[개막] 12.11(금) 17:30 ~ 1.10(일)",
-    "place": "광화문광장 남측·세종로공원",
+    "when": "[개막] 12.11(금) ~ 1.10(일)",
+    "place": "광화문광장 남측~세종로공원",
     "links": [
      {
       "name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020167"
-     },
-     {
-      "name": "팝가",
-      "url": "https://popga.co.kr/content/magazine/629"
      }
     ],
     "end": "2027-01-10"
@@ -166,15 +206,11 @@
    {
     "name": "서울빛초롱축제",
     "when": "[개막] 12.11(금) 18:00 ~ 1.31(일)",
-    "place": "청계광장~삼일교 1.2km",
+    "place": "청계광장~삼일교 청계천 1.2km",
     "links": [
      {
       "name": "내 손안에 서울",
       "url": "https://mediahub.seoul.go.kr/archives/2020167"
-     },
-     {
-      "name": "팝가",
-      "url": "https://popga.co.kr/content/magazine/629"
      }
     ],
     "end": "2027-01-31"
@@ -192,22 +228,50 @@
     "end": "2026-12-12"
    },
    {
-    "name": "신세계스퀘어 크리스마스 미디어파사드",
-    "when": "[일정] 11.6(금) 17:00 ~ 1.31(일)",
-    "place": "신세계백화점 본점 외벽",
+    "name": "스타필드 고양 '별빛 소원숲'",
+    "when": "[일정] 11.13(금) ~ 12.27(일)",
+    "place": "스타필드 고양 (트리 100개·8m 트리)",
     "links": [
      {
-      "name": "서울신문",
-      "url": "https://m.seoul.co.kr/news/economy/2026/11/06/20261106032003"
+      "name": "넥스트데일리",
+      "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047"
+     }
+    ],
+    "end": "2026-12-27"
+   },
+   {
+    "name": "스타필드 수원 '골든 크리스마스'",
+    "when": "[일정] 11.13(금) ~ 1.31(일)",
+    "place": "스타필드 수원 별마당도서관·그랜드 아트리움",
+    "links": [
+     {
+      "name": "넥스트데일리",
+      "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047"
      }
     ],
     "end": "2027-01-31"
+   },
+   {
+    "name": "스타필드 하남 '크리스마스 팩토리' (레고)",
+    "when": "[일정] 11.19(목) ~ 1.17(일)",
+    "place": "스타필드 하남 (9m 트리, 레고 공장 콘셉트)",
+    "links": [
+     {
+      "name": "넥스트데일리",
+      "url": "https://www.nextdaily.co.kr/news/articleView.html?idxno=255047"
+     }
+    ],
+    "end": "2027-01-17"
    },
    {
     "name": "이케아 팝업 (수납·정리)",
     "when": "[일정] 11.24(화) ~ 5.23(일)",
     "place": "현대백화점 판교점 5층",
     "links": [
+     {
+      "name": "뉴스핌",
+      "url": "https://www.newspim.com/news/view/20261124001155"
+     },
      {
       "name": "MTN",
       "url": "https://news.mtn.co.kr/article/2026112412383695880"
@@ -216,84 +280,56 @@
     "end": "2027-05-23"
    },
    {
+    "name": "농가의하루 팝업",
+    "when": "[일정] 12.1(화) ~ 3.2(화)",
+    "place": "스타필드 수원",
+    "links": [
+     {
+      "name": "공감신문",
+      "url": "https://www.gokorea.kr/news/articleView.html?idxno=887694"
+     }
+    ],
+    "end": "2027-03-02"
+   },
+   {
     "name": "마샬 팝업 (국내 첫 팝업)",
     "when": "[일정] 12.4(금) ~ 12.15(화)",
     "place": "타임빌라스 수원",
     "links": [
      {
-      "name": "글로벌뉴스통신",
+      "name": "글로벌뉴스에이전시",
       "url": "https://www.globalnewsagency.kr/news/articleView.html?idxno=506244"
      }
     ],
     "end": "2026-12-15"
    },
    {
-    "name": "블랭킷도넛 갤러리아 팝업",
-    "when": "[마감 임박] 11.27(금) ~ 12.10(목)",
-    "place": "갤러리아 명품관 B1 식품관",
+    "name": "맘스터치 X 블루 아카이브 크리스마스 세트",
+    "when": "[일정] 12.1(화) ~ 12.27(일)",
+    "place": "전국 맘스터치 (DDP점·홍대입구역점·명동점 등 특별 매장)",
     "links": [
      {
-      "name": "공감신문",
-      "url": "https://www.gokorea.kr/news/articleView.html?idxno=887198"
-     }
-    ],
-    "end": "2026-12-10"
-   },
-   {
-    "name": "비자비 Everyday Uniform 팝업",
-    "when": "[마감 임박] 12.4(금) ~ 12.10(목)",
-    "place": "현대백화점 압구정본점 B2",
-    "links": [
-     {
-      "name": "패션비즈",
-      "url": "https://fashionbiz.co.kr/article/231578"
+      "name": "인더스트리뉴스",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90548"
      },
      {
-      "name": "PAP매거진",
-      "url": "https://www.pap-magazine.com/article/vis-a-vis-everyday-uniform-popup-hyundai-apgujeong"
+      "name": "한국면세뉴스",
+      "url": "https://www.kdfnews.com/news/articleView.html?idxno=191679"
      }
     ],
-    "end": "2026-12-10"
+    "end": "2026-12-27"
    },
    {
-    "name": "하이브 시즌그리팅 팝업 '홀리데이 하우스'",
-    "when": "[마감 임박] 12.3(목) ~ 12.13(일)",
-    "place": "더현대 서울 B1",
+    "name": "던킨 X 피너츠 홀리데이 굿즈 매장 판매",
+    "when": "[일정] 12.11(금)",
+    "place": "전국 던킨 매장",
     "links": [
      {
-      "name": "스포츠경향",
-      "url": "https://sports.khan.co.kr/en/article/202611281200007"
+      "name": "세계일보",
+      "url": "https://www.segye.com/newsView/20261206502498"
      }
     ],
-    "end": "2026-12-13"
-   },
-   {
-    "name": "TXT 뿔바투 '쿠키 하우스' 팝업",
-    "when": "[마감 임박] 12.4(금) ~ 12.13(일)",
-    "place": "신세계백화점 강남점 B1 이벤트홀",
-    "links": [
-     {
-      "name": "헤럴드경제",
-      "url": "https://mbiz.heraldcorp.com/article/10958738"
-     },
-     {
-      "name": "딜사이트",
-      "url": "https://news.dealsitetv.com/articles/179643"
-     }
-    ],
-    "end": "2026-12-13"
-   },
-   {
-    "name": "뮷즈 '안녕하길' 팝업",
-    "when": "[마감 임박] 12.5(토) ~ 12.13(일)",
-    "place": "더현대 서울 5층 에픽서울",
-    "links": [
-     {
-      "name": "파이낸셜뉴스",
-      "url": "https://www.fnnews.com/news/202612041505509464"
-     }
-    ],
-    "end": "2026-12-13"
+    "end": "2026-12-11"
    }
   ]
  }
