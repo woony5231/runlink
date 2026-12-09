@@ -57,11 +57,20 @@ def call(op, key, **params):
     return items if isinstance(items, list) else [items]
 
 
-def find_place(name, key):
-    """이름으로 검색해서 주소에 '파주'가 들어간 첫 장소."""
-    for it in call("searchKeyword2", key, keyword=name):
-        if "파주" in (it.get("addr1", "") + it.get("addr2", "")):
-            return it
+def find_place(name, key, search=None):
+    """이름으로 검색해서 주소에 '파주'가 들어간 첫 장소.
+    못 찾으면 띄어쓰기 없앤 이름, 첫 단어(예: '임진각 평화누리' -> '임진각') 순으로 다시 검색."""
+    words = [search, name, name.replace(" ", ""), name.split()[0]]
+    tried = []
+    for kw in words:
+        if not kw or kw in tried:
+            continue
+        tried.append(kw)
+        for it in call("searchKeyword2", key, keyword=kw):
+            if "파주" in (it.get("addr1", "") + it.get("addr2", "")):
+                if kw != name:
+                    print(f"  ('{kw}'(으)로 찾음: {it.get('title')})")
+                return it
     return None
 
 
@@ -93,9 +102,9 @@ def download_clean(url, path):
     return clean.size
 
 
-def get_photo(name, key):
+def get_photo(name, key, search=None):
     os.makedirs(PHOTO_DIR, exist_ok=True)
-    place = find_place(name, key)
+    place = find_place(name, key, search)
     if not place:
         print(f"- {name}: 관광공사에 파주 장소로 없음 -> 그림 카드")
         return None
@@ -122,7 +131,7 @@ def main():
     data = json.load(open(src, encoding="utf-8"))
     for p in data["places"]:
         try:
-            path = get_photo(p["name"], key)
+            path = get_photo(p["name"], key, p.get("search"))
         except Exception as e:
             print(f"- {p['name']}: 실패 {e}")
             path = None
