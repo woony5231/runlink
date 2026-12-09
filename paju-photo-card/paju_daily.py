@@ -150,22 +150,34 @@ else:
 
 prompt = f"오늘은 {today.isoformat()} 입니다.\n아래 검색 결과에서 {ask}\n\n{COMMON}\n\n검색 결과:\n{docs}"
 
-answer = None
+def parse_items(text):
+    """AI 답에서 JSON 꺼내기. 키에 따옴표가 빠진 답(name:"..")도 고쳐서 읽음."""
+    raw = re.search(r"\{.*\}", text, re.S).group(0)
+    try:
+        data = json.loads(raw)
+    except ValueError:
+        fixed = re.sub(r'([{,]\s*)([A-Za-z_][A-Za-z0-9_]*)\s*:', r'\1"\2":', raw)
+        data = json.loads(fixed)
+    return data.get("items") or data.get("events") or []
+
+
+answer, items = None, None
 for m in MODELS:
     try:
         r = post("/chat/completions", {"model": m, "messages": [{"role": "user", "content": prompt}]})
         answer = r["choices"][0]["message"]["content"]
         print("사용 모델:", m)
-        break
     except Exception as e:
         print("모델 실패:", m, e)
+        continue
+    try:
+        items = parse_items(answer)
+        break
+    except Exception:
+        print("AI 응답 해석 실패 -> 다음 모델로:", m)
 if not answer:
     sys.exit("AI 응답이 없어 종료합니다.")
-
-try:
-    parsed = json.loads(re.search(r"\{.*\}", answer, re.S).group(0))
-    items = parsed.get("items") or parsed.get("events") or []
-except Exception:
+if items is None:
     print("AI 응답:\n", answer)
     sys.exit("AI 응답을 해석하지 못했습니다.")
 
