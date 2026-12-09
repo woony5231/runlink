@@ -58,18 +58,26 @@ def call(op, key, **params):
 
 
 def find_place(name, key, search=None):
-    """이름으로 검색해서 주소에 '파주'가 들어간 첫 장소.
-    못 찾으면 띄어쓰기 없앤 이름, 첫 단어(예: '임진각 평화누리' -> '임진각') 순으로 다시 검색."""
-    words = [search, name, name.replace(" ", ""), name.split()[0]]
-    tried = []
-    for kw in words:
-        if not kw or kw in tried:
-            continue
-        tried.append(kw)
-        for it in call("searchKeyword2", key, keyword=kw):
-            if "파주" in (it.get("addr1", "") + it.get("addr2", "")):
-                if kw != name:
-                    print(f"  ('{kw}'(으)로 찾음: {it.get('title')})")
+    """이름으로 검색해서 주소에 '파주'가 들어간 장소.
+    전체 이름으로 못 찾으면 짧은 이름(예: '임진각')으로 다시 찾되,
+    엉뚱한 곳(예: '임진각 수풀누리')이 걸리지 않게 제목에 이름의 단어가 모두 들어간 것만 인정."""
+    words = [w for w in name.split() if w]
+    def paju(items):
+        return [it for it in items if "파주" in (it.get("addr1", "") + it.get("addr2", ""))]
+    def same_place(title):
+        t = title.replace(" ", "")
+        return name.replace(" ", "") in t or all(w in t for w in words)
+    # 1) 직접 지정한 검색어 / 전체 이름
+    for kw in [search, name]:
+        if kw:
+            hit = paju(call("searchKeyword2", key, keyword=kw))
+            if hit:
+                return hit[0]
+    # 2) 띄어쓰기 없앤 이름, 첫 단어 -> 제목이 같은 장소인지 확인
+    for kw in dict.fromkeys([name.replace(" ", ""), words[0]]):
+        for it in paju(call("searchKeyword2", key, keyword=kw)):
+            if same_place(it.get("title", "")):
+                print(f"  ('{kw}'(으)로 찾음: {it.get('title')})")
                 return it
     return None
 
