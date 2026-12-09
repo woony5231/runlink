@@ -228,8 +228,9 @@ if T["kind"] == "event":
         valid = wk or valid
 elif T["kind"] == "notice":
     valid.sort(key=lambda e: e["_e"])
+pool = valid                      # 사진 있는 곳을 먼저 고르려고 후보 전체를 남겨 둠
 valid = valid[:MAX_ITEMS]
-print(f"검증 통과 {len(valid)}건")
+print(f"검증 통과 {len(pool)}건")
 
 
 def fmt(d):
@@ -290,12 +291,20 @@ if USE_PHOTO:
         print("사진 기능 끔:", ex)
         USE_PHOTO = False
 
-for e in valid:
+def clean_name(n):
+    """'파주 나비나라 박물관' -> '나비나라 박물관' (관광공사 검색이 잘 되게)"""
+    n = re.sub(r"^(경기도\s*)?파주(시)?\s*", "", str(n).strip())
+    return n or str(n).strip()
+
+
+# 장소(수·목)는 후보 전체에서 사진을 찾고, 사진 있는 곳을 앞으로 (날짜 순서가 중요한 행사는 그대로)
+targets = pool[:MAX_ITEMS + 3] if T["kind"] == "place" else valid
+for e in targets:
     e["_photo"] = None
     if not USE_PHOTO:
         continue
     if T["kind"] == "place":
-        names_to_try = [e["name"]]
+        names_to_try = list(dict.fromkeys([clean_name(e["name"]), e["name"]]))
     else:  # 행사: 행사 장소 이름으로 (포스터는 저작권 때문에 안 씀)
         names_to_try = [x for x in (e.get("short_place"), e.get("place")) if x]
     for nm in names_to_try:
@@ -305,6 +314,9 @@ for e in valid:
             print("사진 찾기 실패:", nm, ex)
         if e["_photo"]:
             break
+if T["kind"] == "place" and USE_PHOTO:
+    valid = sorted(targets, key=lambda e: e.get("_photo") is None)[:MAX_ITEMS]
+print(f"사진 {sum(1 for e in valid if e.get('_photo'))}/{len(valid)}장 찾음")
 HAS_PHOTO = any(e.get("_photo") for e in valid)
 
 
