@@ -310,6 +310,80 @@ def find_permit(name, account=None):
     return None
 
 
+# ---------------------------------------------------------------
+# 자동 가져오기 (사용자 결정 2026-12-09: 출처 표기하고 먼저 쓰고, 허락은 나중에 받음)
+#   끄기: 실행할 때 AUTO_IMAGES=0  (예: AUTO_IMAGES=0 python openrun_popup.py ...)
+#   저장 위치: ~/auto_images/  (주소별로 한 번만 받음)
+# ---------------------------------------------------------------
+import hashlib, re, urllib.request
+
+AUTO_ON = os.environ.get("AUTO_IMAGES", "1") != "0"
+AUTO_DIR = os.path.expanduser("~/auto_images")
+_UA = {"User-Agent": "Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36"}
+
+
+def _get(url, limit):
+    req = urllib.request.Request(url, headers=_UA)
+    with urllib.request.urlopen(req, timeout=15) as r:
+        return r.read(limit + 1)
+
+
+def fetch_image(url):
+    """이미지 주소를 받아 ~/auto_images/ 에 저장하고 경로를 돌려줌. 실패하면 None"""
+    if not (AUTO_ON and url and url.startswith(("http://", "https://"))):
+        return None
+    os.makedirs(AUTO_DIR, exist_ok=True)
+    path = os.path.join(AUTO_DIR, hashlib.sha1(url.encode()).hexdigest()[:16] + ".img")
+    if os.path.isfile(path):
+        return path if os.path.getsize(path) > 0 else None
+    try:
+        data = _get(url, 8_000_000)
+        if len(data) > 8_000_000:
+            raise ValueError("8MB 넘음")
+        with open(path, "wb") as fp:
+            fp.write(data)
+        with Image.open(path) as im:
+            im.verify()
+            if min(im.size) < 150:
+                raise ValueError("너무 작은 이미지")
+        return path
+    except Exception as e:
+        print("이미지 받기 실패(그림으로 대체):", url[:80], e)
+        open(path, "wb").close()   # 다음에 다시 시도하지 않게 빈 파일 표시
+        return None
+
+
+def og_image(page_url):
+    """웹페이지의 대표 이미지(og:image) 주소. 없으면 None (결과는 ~/auto_images/og.json 에 기억)"""
+    if not (AUTO_ON and page_url and page_url.startswith(("http://", "https://"))):
+        return None
+    memo_p = os.path.join(AUTO_DIR, "og.json")
+    try:
+        memo = json.load(open(memo_p, encoding="utf-8"))
+    except Exception:
+        memo = {}
+    if page_url in memo:
+        return memo[page_url]
+    found = None
+    try:
+        html = _get(page_url, 400_000).decode("utf-8", "ignore")
+        for pat in (r'<meta[^>]+property=["\']og:image(?::secure_url)?["\'][^>]+content=["\']([^"\']+)',
+                    r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+                    r'<meta[^>]+name=["\']twitter:image["\'][^>]+content=["\']([^"\']+)'):
+            m = re.search(pat, html, re.I)
+            if m:
+                found = urllib.request.urljoin(page_url, m.group(1).replace("&amp;", "&"))
+                break
+        if found and re.search(r"logo|favicon|default|noimage|no_image|blank", found, re.I):
+            found = None   # 사이트 로고·기본 이미지는 버림
+    except Exception as e:
+        print("대표 이미지 찾기 실패:", page_url[:80], e)
+    os.makedirs(AUTO_DIR, exist_ok=True)
+    memo[page_url] = found
+    json.dump(memo, open(memo_p, "w", encoding="utf-8"), ensure_ascii=False)
+    return found
+
+
 def _clean_photo(path, w, h):
     """사진을 칸에 꽉 차게 자르고, 메타데이터(EXIF·C2PA 등) 없이 픽셀만 새로 복사"""
     with Image.open(path) as src:
@@ -324,7 +398,7 @@ def _clean_photo(path, w, h):
 
 
 def thumb(img, kind, box, bg=(36, 42, 90), accent=(200, 255, 60), accent2=(255, 79, 139), r=28,
-          name=None, font=None, account=None):
+          name=None, font=None, account=None, url=None, credit=None):
     """카드(img)의 box 자리에 둥근 모서리 그림을 붙임.
     name 이 허락 목록과 맞으면 그림 대신 허락받은 사진 + 출처 문구. 사진 넣었으면 출처 문구를 돌려줌."""
     x0, y0, x1, y1 = [int(v) for v in box]
@@ -334,11 +408,21 @@ def thumb(img, kind, box, bg=(36, 42, 90), accent=(200, 255, 60), accent2=(255, 
     if p:
         try:
             art = _clean_photo(p["image"], w, h)
+            credit = p.get("credit") or ("사진: " + p.get("company", ""))
         except Exception as e:
             print("허락 이미지 열기 실패(그림으로 대체):", e)
-    credit = None
-    if art is not None:
-        credit = p.get("credit") or ("사진: " + p.get("company", ""))
+    if art is None and url:
+        path = fetch_image(url)
+        if path:
+            try:
+                art = _clean_photo(path, w, h)
+                credit = credit or "사진: 출처 사이트"
+            except Exception as e:
+                print("이미지 열기 실패(그림으로 대체):", e)
+    if art is None:
+        credit = None
+        art = draw_art(kind, w, h, bg, accent, accent2)
+    else:
         if font is not None:
             d = ImageDraw.Draw(art)
             tw = d.textlength(credit, font=font)
@@ -353,8 +437,6 @@ def thumb(img, kind, box, bg=(36, 42, 90), accent=(200, 255, 60), accent2=(255, 
             d.text((w - 12, h - bh // 2), credit, font=font, fill=(255, 255, 255), anchor="rm")
         if credit not in USED_CREDITS:
             USED_CREDITS.append(credit)
-    else:
-        art = draw_art(kind, w, h, bg, accent, accent2)
     m = Image.new("L", art.size, 0)
     ImageDraw.Draw(m).rounded_rectangle((0, 0, art.width - 1, art.height - 1), r, fill=255)
     img.paste(art, (x0, y0), m)

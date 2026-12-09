@@ -286,7 +286,8 @@ def card_detail(it, idx, total, today, path):
     tw_, fs = W - 140, 76
     if card_art:
         card_art.thumb(img, "show", (W - 70 - 220, 150, W - 70, 370), **card_art.OPENRUN,
-                       name=f"{it.get('prfnm', '')} {it.get('fcltynm', '')}", font=f(22, False), account="openrun")
+                       name=f"{it.get('prfnm', '')} {it.get('fcltynm', '')}", font=f(22, False), account="openrun",
+                       url=it.get("poster"), credit="포스터 출처: KOPIS")
         d = ImageDraw.Draw(img)
         tw_, fs = W - 140 - 240, 64
     for ln in sd.wrap(d, base_title(it.get("prfnm")), f(fs), tw_, 3):
@@ -405,7 +406,7 @@ def main():
         for it in items:  # 상세 (가격·관람연령·예매처)
             try:
                 det = fetch_detail(key, it["mt20id"])
-                for k in ("pcseguidance", "prfage", "relates", "relateurls", "fcltynm", "area", "genrenm"):
+                for k in ("pcseguidance", "prfage", "relates", "relateurls", "fcltynm", "area", "genrenm", "poster"):
                     if det.get(k):
                         it[k] = det[k]
             except Exception as ex:

@@ -37,10 +37,24 @@ ART_KIND = "popup"   # 지금 만드는 게시물 종류의 그림 (main·주말
 ART_OF = {"popup": "popup", "goods": "goods", "festival": "festival", "ticket": "ticket"}
 
 
-def art(img, kind, box, r=28, name=None):
+def item_image(it):
+    """항목의 이미지 주소와 출처: image_url 필드 > 출처 페이지 대표 이미지(og:image)"""
+    if not card_art:
+        return None, None
+    if it.get("image_url"):
+        return it["image_url"], it.get("image_credit") or ("사진 출처: " + ((it.get("sources") or [{}])[0].get("name") or "출처"))
+    for s in it.get("sources", []):
+        u = card_art.og_image(s.get("url"))
+        if u:
+            return u, "사진 출처: " + (s.get("name") or "출처")
+    return None, None
+
+
+def art(img, kind, box, r=28, name=None, it=None):
     if card_art:
+        url, credit = item_image(it) if it else (None, None)
         card_art.thumb(img, kind or ART_KIND, box, r=r, name=name, font=od.f(22, False),
-                       account="openrun", **card_art.OPENRUN)
+                       account="openrun", url=url, credit=credit, **card_art.OPENRUN)
 
 HOME = os.path.expanduser("~")
 OUT_ROOT = os.path.join(HOME, "openrun", "out")
@@ -221,7 +235,9 @@ def card_cover(title2, sub, highlights, today, path, tag="MON · 서울·경기"
     y = 540
     rows = 7
     if card_art:
-        art(img, ART_KIND, (70, 530, W - 70, 850), r=30)
+        # 표지: 이미지가 있는 첫 항목의 사진 (없으면 그림)
+        top = next((h for h in highlights[:5] if item_image(h)[0]), None)
+        art(img, ART_KIND, (70, 530, W - 70, 850), r=30, name=(top or {}).get("name"), it=top)
         d = ImageDraw.Draw(img)
         y, rows = 880, 3
     for it in highlights[:rows]:
@@ -255,7 +271,7 @@ def card_big(it, today, path):
     tw_ = W - 140
     if card_art:
         art(img, "ticket", (W - 70 - 220, 150, W - 70, 370),
-            name=" ".join(str(it.get(k) or "") for k in ("name", "place", "venue", "region")))
+            name=" ".join(str(it.get(k) or "") for k in ("name", "place", "venue", "region")), it=it)
         d = ImageDraw.Draw(img)
         tw_ = W - 140 - 240
     for ln in wrap_words(d, it.get("name", ""), od.f(76 if not card_art else 64), tw_, 3):

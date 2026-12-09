@@ -361,7 +361,8 @@ def card_detail(r, idx, total, today, path):
     tw_ = W - 140
     if card_art:
         card_art.thumb(img, ART_OF_THEME.get(theme_of(r), "class"), (W - 70 - 200, 150, W - 70, 350), **card_art.SINCHEONG,
-                       name=f"{r.get('SVCNM', '')} {r.get('PLACENM', '')}", font=f(22, False), account="sincheong")
+                       name=f"{r.get('SVCNM', '')} {r.get('PLACENM', '')}", font=f(22, False), account="sincheong",
+                       url=r.get("IMGURL"), credit="사진 출처: 서울시 공공서비스예약")
         d = ImageDraw.Draw(img)
         tw_ = W - 140 - 220
     if org:
