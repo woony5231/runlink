@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """랭킹 게시물 시험: 카드 만들기 → 텔레그램 미리보기로 바로 받기 (게시 아님)
 
-실행:  cd ~ && python rank_test.py
+실행:  python ~/rank_try/rank_test.py   (랭킹 파일 4개를 ~/rank_try 에 두고 실행, 기존 파일은 안 건드림)
 - 시험 폴더 ~/card_test 를 비우고 새로 만듦 (실제 게시 폴더는 건드리지 않음, --no-send)
 - 이번에 새로 만든 파일만 보냄: 움직이는 표지(01.mp4) → 그림 카드(01~04.png)
 - 예시 데이터로 디자인만 보려면:  python rank_test.py --sample
@@ -37,7 +37,8 @@ def main():
     shutil.rmtree(TEST, ignore_errors=True)
     os.makedirs(TEST, exist_ok=True)
     start = time.time() - 1
-    cmd = [sys.executable, "openrun_rank.py", "--no-send", "--out", TEST] + (["--sample"] if "--sample" in sys.argv else [])
+    here = os.path.dirname(os.path.abspath(__file__))   # openrun_rank.py 가 있는 폴더
+    cmd = [sys.executable, os.path.join(here, "openrun_rank.py"), "--no-send", "--out", TEST] + (["--sample"] if "--sample" in sys.argv else [])
     res = subprocess.run(cmd, cwd=HOME, capture_output=True, text=True)
     out = (res.stdout + res.stderr).strip()
     print(out[-2000:])
