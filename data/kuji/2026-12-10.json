@@ -1,0 +1,201 @@
+{
+  "post_date": "2026-12-10",
+  "generated_at": "2026-12-09T20:49:00+09:00",
+  "fx": {
+    "jpy_krw": 8.19,
+    "date": "2026-12-08",
+    "source": "한국수출입은행 고시 매매기준율 (100엔=819.13원, 코리안투데이 12/9 보도)"
+  },
+  "jp": [
+    {
+      "name_ko": "조금만 아이카츠! 앙코르 ~목표는 최고의 스테이지!~",
+      "name_ja": "一番くじちょこっと アイカツ！アンコール～めざせ☆最高のステージ！～",
+      "code": "aikatsu8",
+      "url": "https://1kuji.com/products/aikatsu8",
+      "store_date": "2026-12-10",
+      "online_start": "2026-12-10 17:00",
+      "price_jpy": 550,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "학원 아이돌마스터 Part7",
+      "name_ja": "一番くじ 学園アイドルマスター Part7",
+      "code": "gkmas07",
+      "url": "https://1kuji.com/products/gkmas07",
+      "store_date": "2026-12-12",
+      "online_start": "2026-12-14 17:00",
+      "price_jpy": 850,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "금색의 갓슈!!",
+      "name_ja": "一番くじ 金色のガッシュ！！",
+      "code": "konjiki-no-gash",
+      "url": "https://1kuji.com/products/konjiki-no-gash",
+      "store_date": "2026-12-12",
+      "online_start": "2026-12-14 13:00",
+      "price_jpy": 900,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "포켓몬 30주년 ANNIVERSARY vol.1 (재판매)",
+      "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.1（再販売）",
+      "code": "pk30th_1-2",
+      "url": "https://1kuji.com/products/pk30th_1-2",
+      "store_date": "2026-12-14",
+      "online_start": "",
+      "price_jpy": 750,
+      "rerelease": true,
+      "verified": true
+    },
+    {
+      "name_ko": "학생회에도 구멍은 있다!",
+      "name_ja": "一番くじ 生徒会にも穴はある!",
+      "code": "seitokainoana",
+      "url": "https://1kuji.com/products/seitokainoana",
+      "store_date": "2026-12-14",
+      "online_start": "2026-12-14 11:00",
+      "price_jpy": 700,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "5등분의 신부* ~beachside memories~",
+      "name_ja": "一番くじ 五等分の花嫁＊ 〜beachside memories〜",
+      "code": "5Hanayome22",
+      "url": "https://1kuji.com/products/5Hanayome22",
+      "store_date": "2026-12-16",
+      "online_start": "2026-12-16 17:00",
+      "price_jpy": 3000,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "TV 애니메이션 '란마 1/2' ~중화 컬렉션~",
+      "name_ja": "一番くじ TVアニメ「らんま1/2」 ～中華コレクション～",
+      "code": "ranma3",
+      "url": "https://1kuji.com/products/ranma3",
+      "store_date": "2026-12-18",
+      "online_start": "2026-12-18 17:00",
+      "price_jpy": 790,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "서러브레드 제1R",
+      "name_ja": "一番くじ サラブレッド 第1R",
+      "code": "jra",
+      "url": "https://1kuji.com/products/jra",
+      "store_date": "2026-12-18",
+      "online_start": "2026-12-25 11:00",
+      "price_jpy": 850,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "토이 스토리 Toys' Glorious Memories",
+      "name_ja": "一番くじ 〈トイ・ストーリー〉Toys' Glorious Memories",
+      "code": "disney_toy9",
+      "url": "https://1kuji.com/products/disney_toy9",
+      "store_date": "2026-12-19",
+      "online_start": "",
+      "price_jpy": 781,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "Mrs. GREEN APPLE ~SCENT OF WINTER~ (로손 한정)",
+      "name_ja": "一番くじ　Mrs. GREEN APPLE ～SCENT OF WINTER～",
+      "code": "mrsgreenapple4",
+      "url": "https://1kuji.com/products/mrsgreenapple4",
+      "store_date": "2026-12-19",
+      "online_start": "",
+      "price_jpy": 750,
+      "rerelease": false,
+      "verified": true
+    },
+    {
+      "name_ko": "귀멸의 칼날 ~남매 혈귀~",
+      "name_ja": "一番くじ 鬼滅の刃 ～兄妹の鬼～",
+      "code": "kimetsu31",
+      "url": "https://1kuji.com/products/kimetsu31",
+      "store_date": "2026-12-21",
+      "online_start": "2026-12-21 13:00",
+      "price_jpy": 850,
+      "rerelease": false,
+      "verified": true
+    }
+  ],
+  "kr": [],
+  "next": [
+    {
+      "name_ko": "봇치 더 록! VOLUME 5",
+      "code": "bocchitherock5",
+      "url": "https://1kuji.com/products/bocchitherock5",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "조금만 미니모니。",
+      "code": "minimoni",
+      "url": "https://1kuji.com/products/minimoni",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "나츠메 우인장 포근한 겨울의 한때",
+      "code": "natsume49",
+      "url": "https://1kuji.com/products/natsume49",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "홀로라이브 ~Fairy tale Style~",
+      "code": "hololive-fs",
+      "url": "https://1kuji.com/products/hololive-fs",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "원피스 IMPACT LOG",
+      "code": "onep106",
+      "url": "https://1kuji.com/products/onep106",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "기동전사 건담 SEED FREEDOM & FREEDOM ZERO",
+      "code": "gundam-seed",
+      "url": "https://1kuji.com/products/gundam-seed",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "데스노트 2",
+      "code": "deathnote2",
+      "url": "https://1kuji.com/products/deathnote2",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "드래곤볼 ASSEMBLE COLLECTION ~손오공 소년기 편~ (재판매)",
+      "code": "db_ac-2",
+      "url": "https://1kuji.com/products/db_ac-2",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "승리의 여신: 니케 CHAPTER9",
+      "code": "nikke9",
+      "url": "https://1kuji.com/products/nikke9",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "도쿄 구울",
+      "code": "tokyoghoul8",
+      "url": "https://1kuji.com/products/tokyoghoul8",
+      "month": "2027-01"
+    },
+    {
+      "name_ko": "울트라맨 시리즈 괴수 초대전 vol.3",
+      "code": "ultra24",
+      "url": "https://1kuji.com/products/ultra24",
+      "month": "2027-01"
+    }
+  ]
+}
