@@ -294,7 +294,11 @@ def card_detail(it, idx, total, today, path):
         d.text((70, y), ln, font=f(fs), fill=WHITE)
         y += fs + 18
     area = (it.get("area") or "").replace("특별시", "").replace("광역시", "")
-    d.text((72, y + 6), f"{area} · {it.get('fcltynm', '')}"[:40], font=f(34, False), fill=GRAY)
+    sub = f"{area} · {it.get('fcltynm', '')}"[:40]
+    while y + 6 < 380 and d.textlength(sub, font=f(34, False)) > tw_ and len(sub) > 6:
+        sub = sub[:-2].rstrip() + "…"   # 포스터 옆이면 포스터와 겹치지 않게 줄임
+        sub = sub.replace("……", "…")
+    d.text((72, y + 6), sub, font=f(34, False), fill=GRAY)
     y = max(y + 80, 470)
     dday = (it["_b"].date() - today.date()).days
     y = chip(d, y, "개막", f"{md(it['_b'])}  ·  D-{dday}" if dday > 0 else md(it["_b"]), LIME)
