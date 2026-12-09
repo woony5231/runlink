@@ -96,7 +96,10 @@ def seoul_image():
         for name, _ in sd.SERVICES:
             for r in sd.fetch_service(key, name):
                 p = ca.fetch_image(r.get("IMGURL"))
-                if p: return p, " ".join(str(sd.clean_name(r.get("SVCNM", "")) or "").split())
+                if p:
+                    org, title = sd.clean_name(r.get("SVCNM", ""))
+                    org = org or (r.get("PLACENM") or "").strip()
+                    return p, (f"{org} · {title}" if org else title)
     except Exception as e:
         print("[신청런] 이미지 실패:", e)
     return None, ""
@@ -105,7 +108,10 @@ def seoul_image():
 def paju():
     p, name = paju_photo()
     bg = cover_fit(p, W, H) if p else drawn((255, 196, 150), (120, 150, 110), W, H)
-    im = shade(bg); d = ImageDraw.Draw(im)
+    im = shade(bg, start=0.42, alpha=0.9)
+    top = Image.new("RGBA", (W, H), (0, 0, 0, 0)); td = ImageDraw.Draw(top)
+    for y in range(220): td.line([(0, y), (W, y)], fill=(0, 0, 0, int(110 * (1 - y / 220))))
+    im = Image.alpha_composite(im, top); d = ImageDraw.Draw(im)
     d.text((60, 60), "파주톡", font=F(34, "ExtraBold"), fill="white", stroke_width=2, stroke_fill=(0, 0, 0))
     pill(d, 60, 830, "광탄", (255, 175, 64), (35, 35, 35), 32)
     d.text((60, 915), "주차 쉽고, 한 바퀴 1시간이면 충분해요", font=F(36, "Medium"), fill="white")
@@ -119,20 +125,23 @@ def openrun():
     NAVY, NAVY2, LIME, PINK, SKY = (17, 20, 45), (32, 38, 82), (200, 255, 60), (255, 79, 139), (120, 200, 255)
     posters = openrun_posters()
     im = vgrad(NAVY, NAVY2).convert("RGBA")
-    frames = [((60, 110), (300, 400), -6), ((370, 70), (300, 420), 3), ((690, 130), (300, 400), 7)]
+    frames = [((50, 110), (310, 440), -6), ((375, 70), (310, 460), 3), ((700, 130), (310, 440), 7)]
     for i, ((x, y), (w, h), rot) in enumerate(frames):
         fr = Image.new("RGBA", (w + 24, h + 24), (255, 255, 255, 255))
         ph = cover_fit(posters[i][0], w, h) if i < len(posters) else drawn((140, 120, 200), (40, 40, 70), w, h, i)
         fr.paste(ph, (12, 12)); fr = fr.rotate(rot, expand=True, resample=Image.BICUBIC); im.paste(fr, (x, y), fr)
     d = ImageDraw.Draw(im)
-    d.text((W / 2, 660), "VOL.12 · 서울·경기 이번 주 개막 공연", font=F(36, "Bold"), fill=(210, 215, 240), anchor="mm")
-    stroked(d, (W / 2, 790), "이번 주 오픈런", JUA(118), LIME, NAVY, 10)
+    d.text((W / 2, 720), "VOL.12 · 서울·경기 이번 주 개막 공연", font=F(36, "Bold"), fill=(210, 215, 240), anchor="mm")
+    stroked(d, (W / 2, 850), "이번 주 오픈런", JUA(118), LIME, NAVY, 10)
     f = JUA(96); parts = [("놓치면 ", (255, 255, 255)), ("매진", PINK), (" 각!", (255, 255, 255))]
     x = (W - sum(d.textlength(t, font=f) for t, _ in parts)) / 2
     for t, c in parts:
-        stroked(d, (x, 920), t, f, c, NAVY, 10, anchor="lm"); x += d.textlength(t, font=f)
-    for i, (t, c) in enumerate([("이번 주 개막", LIME), ("예매 순위 TOP", PINK), ("서울·경기", SKY)]):
-        pill(d, 80 + i * 320, 1030, t, c, NAVY, 30)
+        stroked(d, (x, 980), t, f, c, NAVY, 10, anchor="lm"); x += d.textlength(t, font=f)
+    chips = [("이번 주 개막", LIME), ("예매 순위 TOP", PINK), ("서울·경기", SKY)]
+    widths = [d.textlength(t, font=F(30, "ExtraBold")) + 48 for t, _ in chips]
+    gap = 28; x = (W - sum(widths) - gap * (len(chips) - 1)) / 2      # 가운데 정렬, 같은 간격
+    for (t, c), w in zip(chips, widths):
+        pill(d, x, 1090, t, c, NAVY, 30); x += w + gap
     d.text((60, 1260), "@openrun.now", font=F(30), fill=LIME)
     d.text((W - 60, 1260), "포스터 출처: KOPIS" if posters else "그림: 오픈런", font=F(26, "Medium"), fill=(170, 175, 210), anchor="ra")
     return im.convert("RGB")
@@ -152,7 +161,9 @@ def sincheong():
         m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.width, ph.height], radius=36, fill=255)
         d.rounded_rectangle([box[0] + 12, box[1] + 14, box[2] + 12, box[3] + 14], radius=36, fill=(150, 200, 190))
         im.paste(ph, box[:2], m); d = ImageDraw.Draw(im)
-        label = " ".join(name.split())[:22]          # 줄바꿈이 섞이면 글자 길이 재기에서 오류가 나서 한 줄로 정리
+        label = " ".join(name.split())               # 줄바꿈이 섞이면 글자 길이 재기에서 오류가 나서 한 줄로 정리
+        while label and d.textlength(label, font=F(30)) > 700:
+            label = label[:-2].rstrip() + "…" if not label.endswith("…") else label[:-2].rstrip() + "…"
         if label:
             try:
                 lw = d.textlength(label, font=F(30))
