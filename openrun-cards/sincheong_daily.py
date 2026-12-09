@@ -319,10 +319,13 @@ def card_cover(items, today, days, path, th):
             img = cover_v2.sincheong(
                 f, f"{days}일 안에 열리는 {th['label']} {len(items)}곳", th["big"], "접수 오픈", pill_txt,
                 lambda d: footer(d, today), photo=photo, label=label,
-                credit="사진: 서울시 공공서비스예약" if photo else "")
+                credit="사진: 서울시 공공서비스예약" if photo else "",
+                art=(lambda ph, box: card_art.thumb(ph, ART_OF_THEME.get(next((k for k, v in THEMES.items() if v is th), ""), "class"),
+                                                    box, r=0, **card_art.SINCHEONG)) if card_art else None)
             img.save(path)
             return
         except Exception as ex:
+            import traceback; traceback.print_exc()
             print(f"[표지 v2 실패 → 예전 표지] {ex}")
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)
@@ -508,7 +511,7 @@ def main():
     a = ap.parse_args()
 
     FONT_B, FONT_R = find_fonts()
-    print("[글꼴]", FONT_B[0])
+    print("[글꼴]", FONT_B[0], "| 표지 v2:", "켜짐" if (cover_v2 and cover_v2.ON) else "꺼짐(cover_v2.py 없음 또는 COVER_V2=0)")
     today = dt.datetime.now()
 
     if a.sample:

@@ -159,6 +159,7 @@ def card_cover(items, today, path, pill_text="토요일 · 여행·혜택 지원
             img.save(path)
             return
         except Exception as ex:
+            import traceback; traceback.print_exc()
             print(f"[표지 v2 실패 → 예전 표지] {ex}")
     img = Image.new("RGB", (W, H), CREAM)
     d = ImageDraw.Draw(img)

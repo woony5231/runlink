@@ -239,10 +239,11 @@ def card_cover(items, today, start, end, path):
                 [("이번 주 개막", LIME), ("예매 순위 TOP" if ranked else f"{len(items)}편 골라봄", PINK), ("서울·경기", (120, 200, 255))],
                 f"{start.month}.{start.day} – {end.month}.{end.day} · {len(items)}편 · 포스터 출처: KOPIS",
                 lambda d: footer(d, today),
-                art=(lambda ph, box: card_art.thumb(ph, "show", box, r=0, **card_art.OPENRUN)) if card_art else None)
+                art=(lambda ph, box, k=0: card_art.thumb(ph, ["show", "ticket", "calendar"][k % 3], box, r=0, **card_art.OPENRUN)) if card_art else None)
             img.save(path)
             return
         except Exception as ex:
+            import traceback; traceback.print_exc()
             print(f"[표지 v2 실패 → 예전 표지] {ex}")
     img = vgrad(NAVY, NAVY2)
     d = ImageDraw.Draw(img)

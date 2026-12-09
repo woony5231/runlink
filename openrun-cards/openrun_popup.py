@@ -242,10 +242,11 @@ def card_cover(title2, sub, highlights, today, path, tag="MON · 서울·경기"
             img = cover_v2.openrun(
                 imgs, od.f, tag, line1, [("놓치면 ", od.WHITE), ("품절", od.PINK), (" 각!", od.WHITE)],
                 chips, sub, lambda d: footer(d, today, src.replace("사진 출처: ", "사진 ") if src else ""),
-                art=(lambda ph, box: card_art.thumb(ph, ART_KIND, box, r=0, **card_art.OPENRUN)) if card_art else None)
+                art=(lambda ph, box, k=0: card_art.thumb(ph, [ART_KIND, "calendar", "weekend"][k % 3], box, r=0, **card_art.OPENRUN)) if card_art else None)
             img.save(path)
             return
         except Exception as ex:
+            import traceback; traceback.print_exc()
             print(f"[표지 v2 실패 → 예전 표지] {ex}")
     img = od.vgrad(od.NAVY, od.NAVY2)
     d = ImageDraw.Draw(img)

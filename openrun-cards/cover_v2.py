@@ -76,10 +76,12 @@ def looks_like_photo(path):
 
 
 def _stroked(d, xy, txt, font, fill, stroke, sw, anchor="mm", shadow=None):
+    """테두리를 먼저 다 그리고 글자를 위에 덮음 (옆 글자 테두리가 글자를 가리지 않게)"""
     txt = _tsafe(txt)
     if shadow:
         d.text((xy[0], xy[1] + shadow), txt, font=font, fill=stroke, stroke_width=sw, stroke_fill=stroke, anchor=anchor)
-    d.text(xy, txt, font=font, fill=fill, stroke_width=sw, stroke_fill=stroke, anchor=anchor)
+    d.text(xy, txt, font=font, fill=stroke, stroke_width=sw, stroke_fill=stroke, anchor=anchor)
+    d.text(xy, txt, font=font, fill=fill, anchor=anchor)
 
 
 def _pill(d, x, y, txt, bg, fg, font, center=False, pad=24):
@@ -160,7 +162,10 @@ def openrun(images, f, tag, line1, parts, chips, sub, footer, art=None):
             ph = Image.new("RGB", (w, h), (36, 42, 90))
             if art:
                 try:
-                    art(ph, (0, 0, w, h))
+                    try:
+                        art(ph, (0, 0, w, h), i - len(images))   # 빈 칸마다 다른 그림
+                    except TypeError:
+                        art(ph, (0, 0, w, h))
                 except Exception:
                     pass
             fr.paste(ph, (12, 12))
