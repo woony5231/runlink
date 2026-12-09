@@ -226,7 +226,7 @@ def card_cover(title2, sub, highlights, today, path, tag="MON · 서울·경기"
             for h in highlights[:12]:
                 url, cr = item_image(h)
                 pth = cover_v2.image_path(url)
-                if pth:
+                if pth and cover_v2.looks_like_photo(pth):
                     imgs.append(pth)
                     credits.append((cr or "").replace("사진 출처: ", ""))
                 if len(imgs) == 3:

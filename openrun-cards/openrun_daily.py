@@ -231,7 +231,7 @@ def footer(d, today):
 def card_cover(items, today, start, end, path):
     if cover_v2 and cover_v2.ON:
         try:
-            imgs = [x for x in (cover_v2.image_path(it.get("poster")) for it in items[:8]) if x][:3]
+            imgs = [x for x in (cover_v2.image_path(it.get("poster")) for it in items[:8]) if x and cover_v2.looks_like_photo(x)][:3]
             ranked = any(i.get("_rank", 999) < 999 for i in items)
             img = cover_v2.openrun(
                 imgs, f, "WED · 서울·경기", "이번 주 개막 공연",

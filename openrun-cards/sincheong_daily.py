@@ -246,8 +246,11 @@ def find_fonts():
     ]
     for pat in ("~/fonts", "~/.fonts", "~/pajutalk", "~/pajutalk/fonts", "~"):
         d = os.path.expanduser(pat)
-        bold = sorted(glob.glob(os.path.join(d, "*[Bb]old*.[ot]t[fc]")) + glob.glob(os.path.join(d, "*[Bb]lack*.[ot]t[fc]")))
-        reg = sorted(glob.glob(os.path.join(d, "*[Rr]egular*.[ot]t[fc]")) + glob.glob(os.path.join(d, "*[Mm]edium*.[ot]t[fc]")))
+        skip = ("BlackHanSans", "Jua")   # 표지 제목 전용 글꼴은 본문 글꼴로 쓰지 않음
+        bold = sorted(p for p in glob.glob(os.path.join(d, "*[Bb]old*.[ot]t[fc]")) + glob.glob(os.path.join(d, "*[Bb]lack*.[ot]t[fc]"))
+                      if not any(k in os.path.basename(p) for k in skip))
+        reg = sorted(p for p in glob.glob(os.path.join(d, "*[Rr]egular*.[ot]t[fc]")) + glob.glob(os.path.join(d, "*[Mm]edium*.[ot]t[fc]"))
+                     if not any(k in os.path.basename(p) for k in skip))
         if bold and reg:
             idx = 1 if bold[0].endswith(".ttc") else 0
             cands.append((bold[0], reg[0], idx))

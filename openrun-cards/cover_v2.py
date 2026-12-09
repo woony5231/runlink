@@ -3,7 +3,8 @@
 - 파주톡: 사진 꽉 채움 + 아래 어둡게 + 주제 태그 + 제목 2줄
 - 오픈런: 흰 테두리 사진/포스터 3장 기울여 겹치기 + 테두리 둥근 글씨(Jua)
 - 신청런: 테두리·그림자 큰 제목(Black Han Sans) + 날짜 알약 + 아래 사진 또는 코드 그림
-글꼴: ~/fonts/Jua-Regular.ttf, ~/fonts/BlackHanSans-Regular.ttf (없으면 각 스크립트 굵은 글꼴로 대신)
+글꼴: ~/fonts/title/Jua-Regular.ttf, ~/fonts/title/BlackHanSans-Regular.ttf (없으면 각 스크립트 굵은 글꼴로 대신)
+  ※ ~/fonts 바로 아래에 두면 다른 스크립트의 글꼴 자동 찾기가 이 글꼴을 본문용으로 잡아버려서 title 폴더에 따로 둠
 끄기: COVER_V2=0 으로 실행하면 예전 표지
 사진은 픽셀만 새 이미지로 복사해서 메타데이터(EXIF·C2PA 등)가 남지 않음. AI 이미지 안 씀.
 """
@@ -12,7 +13,7 @@ from PIL import Image, ImageDraw, ImageFont
 
 ON = os.environ.get("COVER_V2", "1") != "0"
 W, H = 1080, 1350
-FONT_DIR = os.path.expanduser("~/fonts")
+FONT_DIR = os.path.expanduser("~/fonts/title")
 try:
     import card_art
 except Exception:
@@ -55,7 +56,27 @@ def _shade(im, start, alpha, top=0):
     return Image.alpha_composite(im.convert("RGBA"), ov)
 
 
+def _tsafe(t):
+    """제목 글꼴(Jua·Black Han Sans)에 없는 기호를 바꿈"""
+    return str(t).replace("·", " ").replace("–", "-").replace("—", "-").replace("…", "...")
+
+
+def looks_like_photo(path):
+    """로고·글자만 있는 이미지(흰 바탕이 대부분)나 너무 길쭉한 배너는 표지 사진에서 뺌"""
+    try:
+        with Image.open(path) as im:
+            if max(im.width / im.height, im.height / im.width) > 2.6:
+                return False
+            px = list(im.convert("L").resize((48, 48)).getdata())
+        light = sum(1 for v in px if v > 235) / len(px)
+        dark = sum(1 for v in px if v < 20) / len(px)
+        return light < 0.6 and dark < 0.75
+    except Exception:
+        return False
+
+
 def _stroked(d, xy, txt, font, fill, stroke, sw, anchor="mm", shadow=None):
+    txt = _tsafe(txt)
     if shadow:
         d.text((xy[0], xy[1] + shadow), txt, font=font, fill=stroke, stroke_width=sw, stroke_fill=stroke, anchor=anchor)
     d.text(xy, txt, font=font, fill=fill, stroke_width=sw, stroke_fill=stroke, anchor=anchor)
@@ -71,6 +92,7 @@ def _pill(d, x, y, txt, bg, fg, font, center=False, pad=24):
 
 
 def _shrink(d, txt, make, size, maxw, low=40):
+    txt = _tsafe(txt)
     f = make(size)
     while size > low and d.textlength(txt, font=f) > maxw:
         size -= 4; f = make(size)
@@ -151,6 +173,7 @@ def openrun(images, f, tag, line1, parts, chips, sub, footer, art=None):
     d.text((W / 2, 715), _one_line(d, sub, f(36), W - 120), font=f(36), fill=(210, 215, 240), anchor="mm")
     _stroked(d, (W / 2, 830), line1, _shrink(d, line1, jua, 118, W - 120), LIME, NAVY, 10)
     pf = jua(96)
+    parts = [(_tsafe(t), c) for t, c in parts]
     total = sum(d.textlength(t, font=pf) for t, _ in parts)
     if total > W - 120:
         pf = jua(int(96 * (W - 120) / total)); total = sum(d.textlength(t, font=pf) for t, _ in parts)
