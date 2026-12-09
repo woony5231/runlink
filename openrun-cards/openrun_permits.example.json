@@ -1,0 +1,15 @@
+{
+  "_설명": "허락받은 업체만 넣으세요. match 단어가 행사/장소 이름에 들어 있으면 그림 대신 사진이 들어갑니다. 아래는 예시 값이니 실제 값으로 바꾸세요.",
+  "permits": [
+    {
+      "company": "예시팝업운영사",
+      "match": ["예시 팝업", "예시브랜드"],
+      "image": "~/permitted_images/example_popup.jpg",
+      "credit": "사진: 예시팝업운영사",
+      "accounts": ["openrun"],
+      "permitted": "2026-12-10",
+      "expires": "2027-12-31",
+      "proof": "인스타 DM 캡처 2026-12-10"
+    }
+  ]
+}

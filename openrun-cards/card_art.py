@@ -264,13 +264,101 @@ if __name__ == "__main__":
     print("saved", out)
 
 
-def thumb(img, kind, box, bg=(36, 42, 90), accent=(200, 255, 60), accent2=(255, 79, 139), r=28):
-    """카드(img)의 box=(x0,y0,x1,y1) 자리에 둥근 모서리 그림을 붙임"""
+# ---------------------------------------------------------------
+# 허락받은 업체 이미지 (허락 목록에 있는 업체만, 없으면 그림)
+#   목록 파일: ~/openrun_permits.json   이미지 폴더: ~/permitted_images/
+#   허락 증거(DM·메일 캡처)가 있는 업체만 목록에 넣을 것
+# ---------------------------------------------------------------
+import os, json, datetime
+
+PERMIT_FILE = os.path.expanduser("~/openrun_permits.json")
+USED_CREDITS = []   # 이번 실행에서 실제로 넣은 사진의 출처 문구 (캡션에 쓸 수 있음)
+_permits = None
+
+
+def _load_permits():
+    global _permits
+    if _permits is None:
+        _permits = []
+        try:
+            with open(PERMIT_FILE, encoding="utf-8") as fp:
+                _permits = json.load(fp).get("permits", [])
+        except FileNotFoundError:
+            pass
+        except Exception as e:
+            print("허락 목록 읽기 실패(그림으로 대체):", e)
+    return _permits
+
+
+def find_permit(name, account=None):
+    """name(행사·장소 이름)에 목록의 키워드가 들어 있고, 기간 안이고, 파일이 있으면 그 항목"""
+    if not name:
+        return None
+    today = datetime.date.today().isoformat()
+    low = name.replace(" ", "").lower()
+    for p in _load_permits():
+        if account and p.get("accounts") and account not in p["accounts"]:
+            continue
+        if p.get("expires") and p["expires"] < today:
+            continue
+        img = os.path.expanduser(p.get("image", ""))
+        if not os.path.isfile(img):
+            continue
+        for kw in p.get("match", []):
+            if kw and kw.replace(" ", "").lower() in low:
+                return dict(p, image=img)
+    return None
+
+
+def _clean_photo(path, w, h):
+    """사진을 칸에 꽉 차게 자르고, 메타데이터(EXIF·C2PA 등) 없이 픽셀만 새로 복사"""
+    with Image.open(path) as src:
+        src = src.convert("RGB")
+        k = max(w / src.width, h / src.height)
+        src = src.resize((max(w, round(src.width * k)), max(h, round(src.height * k))), Image.LANCZOS)
+        l, t = (src.width - w) // 2, (src.height - h) // 2
+        src = src.crop((l, t, l + w, t + h))
+        out = Image.new("RGB", (w, h))
+        out.paste(src)
+    return out
+
+
+def thumb(img, kind, box, bg=(36, 42, 90), accent=(200, 255, 60), accent2=(255, 79, 139), r=28,
+          name=None, font=None, account=None):
+    """카드(img)의 box 자리에 둥근 모서리 그림을 붙임.
+    name 이 허락 목록과 맞으면 그림 대신 허락받은 사진 + 출처 문구. 사진 넣었으면 출처 문구를 돌려줌."""
     x0, y0, x1, y1 = [int(v) for v in box]
-    art = draw_art(kind, x1 - x0, y1 - y0, bg, accent, accent2)
+    w, h = x1 - x0, y1 - y0
+    p = find_permit(name, account)
+    art = None
+    if p:
+        try:
+            art = _clean_photo(p["image"], w, h)
+        except Exception as e:
+            print("허락 이미지 열기 실패(그림으로 대체):", e)
+    credit = None
+    if art is not None:
+        credit = p.get("credit") or ("사진: " + p.get("company", ""))
+        if font is not None:
+            d = ImageDraw.Draw(art)
+            tw = d.textlength(credit, font=font)
+            while tw > w - 24 and font.size > 14:   # 업체명이 잘리지 않게 글자부터 줄임
+                font = font.font_variant(size=font.size - 2)
+                tw = d.textlength(credit, font=font)
+            while tw > w - 24 and len(credit) > 4:
+                credit = credit[:-2] + "…"
+                tw = d.textlength(credit, font=font)
+            bh = font.size + 14
+            d.rectangle((0, h - bh, w, h), fill=(0, 0, 0))
+            d.text((w - 12, h - bh // 2), credit, font=font, fill=(255, 255, 255), anchor="rm")
+        if credit not in USED_CREDITS:
+            USED_CREDITS.append(credit)
+    else:
+        art = draw_art(kind, w, h, bg, accent, accent2)
     m = Image.new("L", art.size, 0)
     ImageDraw.Draw(m).rounded_rectangle((0, 0, art.width - 1, art.height - 1), r, fill=255)
     img.paste(art, (x0, y0), m)
+    return credit
 
 
 # 오픈런(남색) / 신청런(크림) 색 묶음

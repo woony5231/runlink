@@ -285,7 +285,8 @@ def card_detail(it, idx, total, today, path):
     y = 160
     tw_, fs = W - 140, 76
     if card_art:
-        card_art.thumb(img, "show", (W - 70 - 220, 150, W - 70, 370), **card_art.OPENRUN)
+        card_art.thumb(img, "show", (W - 70 - 220, 150, W - 70, 370), **card_art.OPENRUN,
+                       name=f"{it.get('prfnm', '')} {it.get('fcltynm', '')}", font=f(22, False), account="openrun")
         d = ImageDraw.Draw(img)
         tw_, fs = W - 140 - 240, 64
     for ln in sd.wrap(d, base_title(it.get("prfnm")), f(fs), tw_, 3):

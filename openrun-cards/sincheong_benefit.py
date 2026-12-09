@@ -187,7 +187,8 @@ def card_detail(it, idx, total, today, path):
     y = 160
     tw_ = W - 140
     if card_art:
-        card_art.thumb(img, ART_OF_KIND.get(it.get("kind"), "money"), (W - 70 - 200, 150, W - 70, 350), **card_art.SINCHEONG)
+        card_art.thumb(img, ART_OF_KIND.get(it.get("kind"), "money"), (W - 70 - 200, 150, W - 70, 350), **card_art.SINCHEONG,
+                       name=f"{it.get('name', '')} {it.get('region', '')}", font=sd.f(22, False), account="sincheong")
         d = ImageDraw.Draw(img)
         tw_ = W - 140 - 220
     if it.get("org"):

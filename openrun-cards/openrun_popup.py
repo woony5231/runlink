@@ -37,9 +37,10 @@ ART_KIND = "popup"   # 지금 만드는 게시물 종류의 그림 (main·주말
 ART_OF = {"popup": "popup", "goods": "goods", "festival": "festival", "ticket": "ticket"}
 
 
-def art(img, kind, box, r=28):
+def art(img, kind, box, r=28, name=None):
     if card_art:
-        card_art.thumb(img, kind or ART_KIND, box, r=r, **card_art.OPENRUN)
+        card_art.thumb(img, kind or ART_KIND, box, r=r, name=name, font=od.f(22, False),
+                       account="openrun", **card_art.OPENRUN)
 
 HOME = os.path.expanduser("~")
 OUT_ROOT = os.path.join(HOME, "openrun", "out")
@@ -253,7 +254,8 @@ def card_big(it, today, path):
     y = 160
     tw_ = W - 140
     if card_art:
-        art(img, "ticket", (W - 70 - 220, 150, W - 70, 370))
+        art(img, "ticket", (W - 70 - 220, 150, W - 70, 370),
+            name=" ".join(str(it.get(k) or "") for k in ("name", "place", "venue", "region")))
         d = ImageDraw.Draw(img)
         tw_ = W - 140 - 240
     for ln in wrap_words(d, it.get("name", ""), od.f(76 if not card_art else 64), tw_, 3):
