@@ -96,7 +96,7 @@ def seoul_image():
         for name, _ in sd.SERVICES:
             for r in sd.fetch_service(key, name):
                 p = ca.fetch_image(r.get("IMGURL"))
-                if p: return p, sd.clean_name(r.get("SVCNM", ""))
+                if p: return p, " ".join(str(sd.clean_name(r.get("SVCNM", "")) or "").split())
     except Exception as e:
         print("[신청런] 이미지 실패:", e)
     return None, ""
@@ -152,8 +152,14 @@ def sincheong():
         m = Image.new("L", ph.size, 0); ImageDraw.Draw(m).rounded_rectangle([0, 0, ph.width, ph.height], radius=36, fill=255)
         d.rounded_rectangle([box[0] + 12, box[1] + 14, box[2] + 12, box[3] + 14], radius=36, fill=(150, 200, 190))
         im.paste(ph, box[:2], m); d = ImageDraw.Draw(im)
-        d.rounded_rectangle([box[0] + 20, box[3] - 70, box[0] + 20 + min(640, int(d.textlength(name[:24], font=F(30)) + 40)), box[3] - 20], radius=24, fill=(255, 255, 255))
-        d.text((box[0] + 40, box[3] - 45), name[:24], font=F(30), fill=INK, anchor="lm")
+        label = " ".join(name.split())[:22]          # 줄바꿈이 섞이면 글자 길이 재기에서 오류가 나서 한 줄로 정리
+        if label:
+            try:
+                lw = d.textlength(label, font=F(30))
+            except Exception:
+                lw = 30 * len(label)
+            d.rounded_rectangle([box[0] + 20, box[3] - 70, box[0] + 20 + min(640, int(lw + 40)), box[3] - 20], radius=24, fill=(255, 255, 255))
+            d.text((box[0] + 40, box[3] - 45), label, font=F(30), fill=INK, anchor="lm")
     else:
         d.rounded_rectangle([340, 860, 740, 1180], radius=40, fill=ORANGE)
     d.text((W / 2, 1240), "사진: 서울시 공공서비스예약" if p else "그림: 신청런", font=F(24, "Medium"), fill=(90, 110, 110), anchor="mm")
