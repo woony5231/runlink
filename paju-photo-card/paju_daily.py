@@ -9,7 +9,7 @@
 #       python ~/paju_daily.py --no-photo  (사진 없이 예전처럼)
 # 사진: 한국관광공사 TourAPI 사진 중 '공공누리 제1유형'만 사용 (~/paju_photo_fetch.py)
 #       장소(수·목)는 장소 이름, 행사(월·금)는 행사 장소 이름으로 찾음. 생활정보(화)는 사진 없음
-#       못 찾으면 예전 디자인 그대로. AI 이미지·is_ai_generated 사용 안 함
+#       못 찾으면 예전 디자인 그대로. AI 이미지·AI 표시 옵션 사용 안 함
 import os, sys, json, re, datetime, subprocess, urllib.request, urllib.parse
 
 HOME = os.path.expanduser("~")
