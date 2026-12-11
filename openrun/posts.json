@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-11",
+  "permalink": "https://www.instagram.com/reel/DgxdKP3z8ud/",
+  "items": [
+   {
+    "name": "🐶 가나디 우체국 팝업",
+    "when": "12/15~12/31 · 사전예약은 네이버 예약에서 '가나디 우체국' 검색 · 현장 접수 12/15부터 매일 09:00 (B2 지하철 연결통로 입구)",
+    "place": "더현대 서울 지하 1층 아이코닉존",
+    "links": [
+     {
+      "name": "네이버 예약 바로가기",
+      "url": "https://booking.naver.com/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "🏐 신인감독 김연경2 팝업",
+    "when": "~12/16 · 입장 무료 · 네이버 사전예약 또는 현장 대기",
+    "place": "더현대 서울 5층 웨이브 서울",
+    "links": [
+     {
+      "name": "네이버 예약 바로가기",
+      "url": "https://booking.naver.com/"
+     }
+    ],
+    "end": "2026-12-16"
+   },
+   {
+    "name": "🏀 슬램덩크 디 오리진 팝업",
+    "when": "~2027/1/10 · 입장 무료 · 12월 네이버 사전예약 우선, 1월부터 현장 대기",
+    "place": "용산 아이파크몰 6층 팝콘D스퀘어",
+    "links": [
+     {
+      "name": "네이버 예약 바로가기",
+      "url": "https://booking.naver.com/"
+     }
+    ],
+    "end": "2027-01-10"
+   },
+   {
+    "name": "🎤 아이브 앙코르 콘서트 티켓",
+    "when": "국내 팬클럽 선예매 12/16 20:00 · 일반예매 12/18 20:00 · 멜론티켓에서 '아이브' 검색",
+    "place": "2027/1/29~31 KSPO DOME",
+    "links": [
+     {
+      "name": "멜론티켓 바로가기",
+      "url": "https://ticket.melon.com/"
+     }
+    ],
+    "end": "2026-12-18"
+   }
+  ]
+ },
+ {
   "date": "2026-12-10",
   "permalink": "https://www.instagram.com/p/DgvteB3E3A5/",
   "items": [
