@@ -1,5 +1,83 @@
 [
  {
+  "date": "2026-12-12",
+  "permalink": "https://www.instagram.com/p/Dg03EA7AfgZ/",
+  "items": [
+   {
+    "name": "완도 반값여행 7차 (여행경비 50% 환급)",
+    "when": "[신청] 11.30(월) ~ 12.15(화)",
+    "place": "문화체육관광부·한국관광공사·완도군 · 전남",
+    "links": [
+     {
+      "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
+      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
+     }
+    ],
+    "end": "2026-12-15"
+   },
+   {
+    "name": "거창 반값여행 3차 (여행경비 50% 환급)",
+    "when": "[신청] 11.27(금) ~ 12.20(일)",
+    "place": "문화체육관광부·한국관광공사·거창군 · 경남",
+    "links": [
+     {
+      "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
+      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
+     }
+    ],
+    "end": "2026-12-20"
+   },
+   {
+    "name": "밀양 반값여행 8차 (여행경비 50% 환급)",
+    "when": "[신청] 12.7(월) ~ 12.21(월)",
+    "place": "문화체육관광부·한국관광공사·밀양시 · 경남",
+    "links": [
+     {
+      "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
+      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
+     },
+     {
+      "name": "SBS Biz(서플) 올해 마지막 반값여행 기사",
+      "url": "https://supple.kr/news/cmxawcak9pe5kdgw0bf6hzkow"
+     }
+    ],
+    "end": "2026-12-21"
+   },
+   {
+    "name": "근로자 휴가지원 적립금 연말 사용 마감",
+    "when": "[신청]  ~ 12.31(목)",
+    "place": "문화체육관광부·한국관광공사 · 전국",
+    "links": [
+     {
+      "name": "2026 근로자 휴가지원사업 모집 공고(한국관광공사)",
+      "url": "https://vacation.visitkorea.or.kr/admin/vt/202601/4c0ee3d0-013f-4000-92cd-f497f3b92481.pdf"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "고향사랑기부 올해 세액공제 12/31 마감",
+    "when": "[신청]  ~ 12.31(목)",
+    "place": "행정안전부·각 지자체 · 전국",
+    "links": [
+     {
+      "name": "서울시 고향사랑기부제 안내",
+      "url": "https://news.seoul.go.kr/gov/archives/572559"
+     },
+     {
+      "name": "정책브리핑 고향사랑기부 세액공제 확대(2027년부터)",
+      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148969910"
+     },
+     {
+      "name": "강남구 고향사랑기부제 카드뉴스",
+      "url": "https://www.gangnam.go.kr/board/cardnews/1218/view.do?mid=fm0306"
+     }
+    ],
+    "end": "2026-12-31"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "items": [
    {
