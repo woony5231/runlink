@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-11",
+  "items": [
+   {
+    "name": "💰 고향사랑기부제 위기브 — 10만 원 기부 순위 신청처",
+    "when": "무주·나주·아산 12/15까지 · 위기브에서 지자체명 검색",
+    "place": "위기브 (wegive.co.kr)",
+    "links": [
+     {
+      "name": "위기브 바로가기",
+      "url": "https://www.wegive.co.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "✈️ 지역사랑 휴가지원 (대한민국 반값여행)",
+    "when": "여행 전 사전 신청 필수 · 지역별 예산 소진 시 조기 마감",
+    "place": "대한민국 구석구석 공식 페이지",
+    "links": [
+     {
+      "name": "공식 신청 페이지",
+      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
+     }
+    ],
+    "end": "2027-01-31"
+   }
+  ]
+ },
+ {
   "date": "2026-12-07",
   "permalink": "https://www.instagram.com/p/DgogZPoj7--/",
   "items": [
