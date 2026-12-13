@@ -1,5 +1,59 @@
 [
  {
+  "date": "2026-12-13",
+  "permalink": "https://www.instagram.com/reel/Dg3060hO10M/",
+  "items": [
+   {
+    "name": "🐶 가나디 우체국 팝업 (12/15 오픈)",
+    "when": "12/15~12/31 · 현장 접수 12/15부터 매일 09:00 (B2 지하철 연결통로 입구) · 알림톡 후 10분 내 입장",
+    "place": "더현대 서울 지하 1층 아이코닉존",
+    "links": [
+     {
+      "name": "네이버 예약에서 '가나디 우체국' 검색",
+      "url": "https://booking.naver.com/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "🏐 신인감독 김연경2 팝업 (12/16 종료)",
+    "when": "~12/16 · 입장 무료 · 네이버 사전예약 또는 현장 대기 · 입장 마감 운영 종료 30분 전",
+    "place": "더현대 서울 5층 웨이브 서울",
+    "links": [
+     {
+      "name": "네이버 예약 바로가기",
+      "url": "https://booking.naver.com/"
+     }
+    ],
+    "end": "2026-12-16"
+   },
+   {
+    "name": "🏥 치이카와 클리닉 팝업 (사전예약 필수)",
+    "when": "~2027/1/10 · 100% 사전예약제 · 잔여 회차는 팝콘D플레이에서 확인",
+    "place": "더현대 서울 5층 웨이브 서울",
+    "links": [
+     {
+      "name": "팝콘D플레이 예약 페이지",
+      "url": "https://www.popcondplay.com/reserve/view/124"
+     }
+    ],
+    "end": "2027-01-10"
+   },
+   {
+    "name": "🎄 크리스마스 빌리지 (12/18 미운영)",
+    "when": "~12/31 · 입장 무료 · 예약 없으면 더현대Hi 앱 현장 웨이팅 11:30부터 · 12/18 미운영",
+    "place": "더현대 서울 5층 사운즈 포레스트",
+    "links": [
+     {
+      "name": "더현대 서울 안내",
+      "url": "https://www.ehyundai.com/newPortal/DP/DP000000_V.do?branchCd=B00140000"
+     }
+    ],
+    "end": "2026-12-31"
+   }
+  ]
+ },
+ {
   "date": "2026-12-11",
   "permalink": "https://www.instagram.com/reel/DgxdKP3z8ud/",
   "items": [
