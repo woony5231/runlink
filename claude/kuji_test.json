@@ -1,0 +1,77 @@
+{
+ "post_date": "2026-12-10",
+ "generated_at": "2026-12-09T20:50:00+09:00",
+ "fx": {
+  "jpy_krw": 9.3,
+  "date": "2026-12-09",
+  "source": "예시"
+ },
+ "jp": [
+  {
+   "name_ko": "금색의 갓슈!!",
+   "name_ja": "一番くじ 金色のガッシュ！！",
+   "code": "konjiki-no-gash",
+   "url": "https://1kuji.com/products/konjiki-no-gash",
+   "store_date": "2026-12-12",
+   "online_start": "2026-12-14 13:00",
+   "price_jpy": 900,
+   "rerelease": false,
+   "verified": true,
+   "image": "https://assets.1kuji.com/uploads/product/top_banner/10806/aaa73cda-4b66-41a0-8789-6f768514d291.webp",
+   "gallery": [
+    "https://assets.1kuji.com/uploads/product_gallery/image/3779/57e12640-a6fd-4ed3-bebb-13ab11865300.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/3780/e57b19f8-e77e-4fd6-a3fb-57559b653ad7.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/3781/981d8dfc-bffe-47ce-80cf-22df4d3d158e.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/3782/4988c77f-b569-4bf1-b824-cfebcf46150b.webp"
+   ],
+   "copyright": "©MAKOTO RAIKU"
+  },
+  {
+   "name_ko": "포켓몬 30주년 vol.1",
+   "name_ja": "一番くじ Pokémon 30th ANNIVERSARY vol.1（再販売）",
+   "code": "pk30th_1-2",
+   "url": "https://1kuji.com/products/pk30th_1-2",
+   "store_date": "2026-12-14",
+   "online_start": "",
+   "price_jpy": 750,
+   "rerelease": true,
+   "verified": true,
+   "image": "https://assets.1kuji.com/uploads/product/top_banner/10813/51cc88be-6049-42fe-8821-3a6323785cba.webp",
+   "gallery": [
+    "https://assets.1kuji.com/uploads/product_gallery/image/2964/4cee3baf-9929-4e5e-af2c-9f04122db428.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/2963/dedd1129-487a-48a2-b48f-fb402c1684c1.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/2965/9b83634b-8429-4e9a-8e44-43b31ec64fe6.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/2966/01f11b4e-9f19-4520-a04b-a0e046317ecc.webp"
+   ],
+   "copyright": "©Nintendo･Creatures･GAME FREAK･TV Tokyo･ShoPro･JR Kikaku ©Pokémon"
+  },
+  {
+   "name_ko": "오등분의 신부* ~beachside memories~",
+   "name_ja": "一番くじ 五等分の花嫁＊ 〜beachside memories〜",
+   "code": "5Hanayome22",
+   "url": "https://1kuji.com/products/5Hanayome22",
+   "store_date": "2026-12-16",
+   "online_start": "2026-12-16 17:00",
+   "price_jpy": 3000,
+   "rerelease": false,
+   "verified": true,
+   "image": "https://assets.1kuji.com/uploads/product/top_banner/10734/71cba6ca-9dc1-4e96-adde-7b6680f7abb1.webp",
+   "gallery": [
+    "https://assets.1kuji.com/uploads/product_gallery/image/3595/83594834-1067-45d0-9a71-a0b372b95522.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/3596/a8c9d6cc-2f99-4ff5-b0c2-03ee8d70002e.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/3597/e9758e8a-ecf8-42a0-8fc7-3d2b919f7065.webp",
+    "https://assets.1kuji.com/uploads/product_gallery/image/3598/e705b570-a0dd-495a-a9d4-af9a986a82e3.webp"
+   ],
+   "copyright": "©春場ねぎ・講談社／「五等分の花嫁＊」製作委員会"
+  }
+ ],
+ "kr": [],
+ "next": [
+  {
+   "name_ko": "예시 다음달 상품",
+   "code": "x",
+   "url": "",
+   "month": "2027-01"
+  }
+ ]
+}
