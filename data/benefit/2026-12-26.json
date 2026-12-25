@@ -1,0 +1,141 @@
+{
+ "post_date": "2026-12-26",
+ "generated_at": "2026-12-25T20:46:06+09:00",
+ "items": [
+  {
+   "kind": "travel",
+   "name": "화천 반값여행 2차 (여행경비 50% 환급)",
+   "org": "문화체육관광부·한국관광공사·화천군",
+   "who": "화천 외 지역 거주 여행객",
+   "amount": "여행경비 50% 지역화폐 환급, 1인 최대 10만원(2인 이상 20만원), 청년 1인 14만원",
+   "apply_start": "2026-10-29",
+   "apply_end": "",
+   "use_end": "2026-12-31",
+   "how": "대한민국 구석구석 반값여행 페이지에서 신청, 환급은 제로페이 · 선착순, 예산 소진 시 조기 마감",
+   "region": "강원",
+   "sources": [
+    {
+     "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
+     "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+     "date": "2026-12-24"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "kind": "worker",
+   "name": "근로자 휴가지원 적립금 연말 사용 마감",
+   "org": "문화체육관광부·한국관광공사",
+   "who": "2026년 근로자 휴가지원사업 참여 근로자",
+   "amount": "적립금 최대 40만원(본인 20만·기업 10만·정부 10만원)을 전용 몰에서 사용",
+   "apply_start": "",
+   "apply_end": "",
+   "use_end": "2026-12-31",
+   "how": "휴가샵(전용 온라인몰)에서 국내여행 상품 결제 · 미사용 시 다음 참여 제한될 수 있음",
+   "region": "전국",
+   "sources": [
+    {
+     "name": "2026 근로자 휴가지원사업 모집 공고(한국관광공사)",
+     "url": "https://vacation.visitkorea.or.kr/admin/vt/202601/4c0ee3d0-013f-4000-92cd-f497f3b92481.pdf",
+     "date": "2026-01-30"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "kind": "voucher",
+   "name": "문화누리카드 잔액 12/31 사용 마감",
+   "org": "문화체육관광부·한국문화예술위원회",
+   "who": "올해 문화누리카드를 발급받은 6세 이상 기초생활수급자·차상위계층",
+   "amount": "1인 연 15만원(2008~2013년생·1962~1966년생은 1만원 추가)",
+   "apply_start": "",
+   "apply_end": "",
+   "use_end": "2026-12-31",
+   "how": "문화·관광·체육 가맹점에서 카드 결제 · 남은 금액은 다음 해로 넘어가지 않음",
+   "region": "전국",
+   "sources": [
+    {
+     "name": "강남구 2026 문화누리카드 사용처·가맹점 안내",
+     "url": "https://www.gangnam.go.kr/board/B_000001/1076711/view.do?mid=ID01_040201",
+     "date": "2026-11-02"
+    },
+    {
+     "name": "위키트리 2026 문화누리카드 잔액 사용 기간",
+     "url": "https://www.wikitree.co.kr/articles/1176280",
+     "date": "2026-11-20"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "kind": "local",
+   "name": "고향사랑기부 올해 세액공제 12/31 마감",
+   "org": "행정안전부·각 지자체",
+   "who": "주소지 외 지자체에 기부하는 개인",
+   "amount": "10만원까지 전액, 10만~20만원 44%, 20만원 초과 16.5% 세액공제 · 답례품 기부액 30% 이내 · 연 2,000만원 한도",
+   "apply_start": "",
+   "apply_end": "2026-12-31",
+   "use_end": "",
+   "how": "고향사랑e음 누리집·앱 또는 NH농협은행 창구 · 세무 상담이 아닌 공식 안내 요약",
+   "region": "전국",
+   "sources": [
+    {
+     "name": "서울시 고향사랑기부제 안내",
+     "url": "https://news.seoul.go.kr/gov/archives/572559",
+     "date": "2026-03-11"
+    },
+    {
+     "name": "정책브리핑 고향사랑기부 세액공제 확대(2027년부터)",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148969910",
+     "date": "2026-08-12"
+    },
+    {
+     "name": "강남구 고향사랑기부제 카드뉴스",
+     "url": "https://www.gangnam.go.kr/board/cardnews/1218/view.do?mid=fm0306",
+     "date": "2026-05-18"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "kind": "travel",
+   "name": "강진 반값여행 4차 (여행경비 50% 환급)",
+   "org": "문화체육관광부·한국관광공사·강진군",
+   "who": "강진 외 지역 거주 여행객",
+   "amount": "여행경비 50% 지역화폐 환급, 1인 최대 10만원(2인 이상 20만원), 청년 1인 14만원",
+   "apply_start": "2026-11-30",
+   "apply_end": "",
+   "use_end": "2027-01-03",
+   "how": "대한민국 구석구석 반값여행 페이지에서 신청, 환급은 chak 앱(강진사랑상품권) · 선착순, 예산 소진 시 조기 마감",
+   "region": "전남",
+   "sources": [
+    {
+     "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
+     "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+     "date": "2026-12-24"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "kind": "local",
+   "name": "창원시티투어 겨울 야간 특별노선",
+   "org": "창원특례시",
+   "who": "누구나 (48개월 미만 무료)",
+   "amount": "성인 5,000원, 청소년 등 3,000원",
+   "apply_start": "",
+   "apply_end": "",
+   "use_end": "2027-01-31",
+   "how": "창원 만남의 광장 18:30 출발, 12~1월 매주 금·토 1회 · 창원시티투어 누리집 사전 예약",
+   "region": "경남",
+   "sources": [
+    {
+     "name": "브레이크뉴스 창원 시티투어버스 야간 특별노선",
+     "url": "http://breaknews.com/1255138",
+     "date": "2026-11-30"
+    }
+   ],
+   "verified": false
+  }
+ ]
+}
