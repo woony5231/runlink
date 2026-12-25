@@ -1,5 +1,50 @@
 [
  {
+  "date": "2026-12-26",
+  "items": [
+   {
+    "name": "👨‍👩‍👧 부모님께 공유 — 에너지바우처 신청 (~12/31)",
+    "when": "1인 295,200원~4인 이상 701,300원 · 기초생활수급 세대 중 노인·영유아·장애인 등 특성기준 세대 · 행정복지센터 또는 복지로 · 문의 1600-3190 · 12월 말 접수 일시 중단 가능, 미리 신청",
+    "place": "복지로 / 에너지바우처 공식 안내",
+    "links": [
+     {
+      "name": "복지로 신청 바로가기",
+      "url": "https://www.bokjiro.go.kr/"
+     },
+     {
+      "name": "에너지바우처 공식 안내",
+      "url": "https://www.energyv.or.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "🎭 문화누리카드 잔액 사용 (~12/31 23:59)",
+    "when": "미사용 지원금은 국고 자동 반납·이월 불가 · 잔액 확인 누리집·앱·1544-3412",
+    "place": "문화누리카드 누리집",
+    "links": [
+     {
+      "name": "문화누리카드 잔액 확인",
+      "url": "https://www.mnuri.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "🩺 국가건강검진 짝수년생 무료 (~12/31)",
+    "when": "만 20세 이상 짝수년도 출생자 일반검진 본인부담 없음 · 대상 조회 국민건강보험공단 누리집·앱·1577-1000",
+    "place": "국민건강보험공단",
+    "links": [
+     {
+      "name": "건강검진 대상 조회 (공단)",
+      "url": "https://www.nhis.or.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "items": [
    {
@@ -34,33 +79,71 @@
   ]
  },
  {
-  "date": "2026-12-16",
-  "permalink": "https://www.instagram.com/p/DhAkL1sjm18/",
+  "date": "2026-12-24",
+  "permalink": "https://www.instagram.com/p/DhVB6cYjt43/",
   "items": [
    {
-    "name": "🎬 송파 키즈 크리에이터 스쿨 (12/24까지 신청)",
-    "when": "송파 관내 초4~6 · 총 24명 선착순 · 교육 2027-01-05~08",
-    "place": "송파런 교육포털에서 '키즈 크리에이터' 검색 후 신청",
+    "name": "⏰ 12/31 마감 체크리스트 — 고향사랑기부 20만원 혜택",
+    "when": "10만원 전액공제+답례품 최대 3만원 · 20만원 기부 시 공제 14만4천원+답례품 최대 6만원 · 고향사랑e음 12/31 23:30 실질 마감",
+    "place": "고향사랑e음 / 위기브",
     "links": [
      {
-      "name": "송파런 교육포털",
-      "url": "https://www.songpa.go.kr/learn"
+      "name": "고향사랑e음 기부하기",
+      "url": "https://www.ilovegohyang.go.kr/"
+     },
+     {
+      "name": "위기브 바로가기",
+      "url": "https://www.wegive.co.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "🏦 연금저축·IRP 최대 148만5천원 환급 (~12/31 납입)",
+    "when": "연금저축 600만+IRP 합산 900만원 한도 · 총급여 5,500만원 이하 16.5% · 중도해지 시 세금 주의",
+    "place": "국세청 연말정산 안내",
+    "links": [
+     {
+      "name": "국세청 연말정산 안내",
+      "url": "https://www.nts.go.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   },
+   {
+    "name": "🏠 청약통장 소득공제 최대 120만원 (~12/31 납입)",
+    "when": "연 300만원 한도 40% 소득공제(세액공제 아님) · 총급여 7천만원 이하 무주택 세대주·배우자 · 무주택확인서 내년 2월 말까지 은행 제출",
+    "place": "국세청 연말정산 안내",
+    "links": [
+     {
+      "name": "국세청 연말정산 안내",
+      "url": "https://www.nts.go.kr/"
+     }
+    ],
+    "end": "2026-12-31"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-23",
+  "items": [
+   {
+    "name": "👴 노인일자리 130만 개 (집중모집 12/24 마감·지역별 상이)",
+    "when": "공익활동형 기초연금 65세 이상 등 · 지역·기관마다 모집 시기 다를 수 있어 동네 일정 확인 · 상담 1544-3388",
+    "place": "노인일자리 여기",
+    "links": [
+     {
+      "name": "노인일자리 여기 바로가기",
+      "url": "https://www.seniorro.or.kr/"
      }
     ],
     "end": "2026-12-24"
-   },
-   {
-    "name": "🏦 한국은행 화폐박물관 어린이 교실 (전 회차 마감)",
-    "when": "초3~6 · 12/16 10:00 선착순 접수 · 12/16 저녁 확인 기준 1~4회차 모두 마감",
-    "place": "한국은행 화폐박물관 공식 공지",
-    "links": [
-     {
-      "name": "화폐박물관 공지",
-      "url": "https://www.bok.or.kr/museum/bbs/B0000254/view.do?menuNo=700785&nttId=11067564"
-     }
-    ],
-    "end": "2026-12-17"
-   },
+   }
+  ]
+ },
+ {
+  "date": "2026-12-16",
+  "items": [
    {
     "name": "🦺 인천 학생안전체험관 겨울방학 안전체험 (신청중)",
     "when": "12/16 13:00 신청 시작 · 2027-02-01 15:00까지 선착순 · 직접체험 잔여 있음(12/16 저녁 확인)",
@@ -72,186 +155,6 @@
      }
     ],
     "end": "2027-02-01"
-   }
-  ]
- },
- {
-  "date": "2026-12-15",
-  "permalink": "https://www.instagram.com/reel/Dg95fWlPI6V/",
-  "items": [
-   {
-    "name": "🛒 소상공인 온라인쇼핑몰 판매지원 180만 원 상당 (12/18 18:00 마감)",
-    "when": "소상공인 150개사 내외 추가 모집 · 정부지원금 180만 원 상당·자부담 없음(현금 아님) · 희망 쇼핑몰 입점·상품등록 완료 필요 · 지원 선정일부터 2027/1/31까지",
-    "place": "판판대로(fanfandaero.kr) 회원가입 후 온라인 신청 · 문의 온판상담소 1899-0309",
-    "links": [
-     {
-      "name": "판판대로 신청",
-      "url": "https://fanfandaero.kr/"
-     }
-    ],
-    "end": "2026-12-18"
-   }
-  ]
- },
- {
-  "date": "2026-12-15",
-  "permalink": "https://www.instagram.com/p/Dg8iAvogXFw/",
-  "items": [
-   {
-    "name": "고효율 LED 지원",
-    "when": "[신청]  ~ 12.18(금)",
-    "place": "한국전력공사 · 전국",
-    "links": [
-     {
-      "name": "정부24",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2002035&bnefType=all&svcId=B41000200008"
-     }
-    ],
-    "end": "2026-12-18"
-   },
-   {
-    "name": "(마포구)청년 면접정장 대여사업",
-    "when": "[신청]  ~ 12.18(금)",
-    "place": "서울특별시 마포구 · 서울",
-    "links": [
-     {
-      "name": "정부24",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149716&bnefType=all&svcId=313000000155"
-     }
-    ],
-    "end": "2026-12-18"
-   },
-   {
-    "name": "저소득층지원사업 특기교육비",
-    "when": "[신청]  ~ 12.18(금)",
-    "place": "경기도 양주시 · 경기 양주시",
-    "links": [
-     {
-      "name": "정부24",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150429&bnefType=all&svcId=559000000433"
-     }
-    ],
-    "end": "2026-12-18"
-   },
-   {
-    "name": "영구피임 복원시술비 지원",
-    "when": "[신청]  ~ 12.18(금)",
-    "place": "경기도 군포시 · 경기 군포시",
-    "links": [
-     {
-      "name": "정부24",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170441&bnefType=all&svcId=402000000150"
-     }
-    ],
-    "end": "2026-12-18"
-   },
-   {
-    "name": "북한이탈주민 자녀 학습비 지원",
-    "when": "[신청]  ~ 12.18(금)",
-    "place": "경기도 김포시 · 경기 김포시",
-    "links": [
-     {
-      "name": "정부24",
-      "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170723&bnefType=all&svcId=409000000157"
-     }
-    ],
-    "end": "2026-12-18"
-   }
-  ]
- },
- {
-  "date": "2026-12-13",
-  "permalink": "https://www.instagram.com/reel/Dg30z4aOnzE/",
-  "items": [
-   {
-    "name": "💳 소상공인 경영안정 바우처 25만 원 (12/18 18:00 마감 잠정)",
-    "when": "연매출 0원 초과 1억400만 원 미만·2025-12-31 이전 개업 · 예산 소진 시 조기 마감 · 사용도 12/31까지",
-    "place": "소상공인24 / 소상공인경영안정바우처.kr",
-    "links": [
-     {
-      "name": "소상공인경영안정바우처 신청",
-      "url": "https://voucher.sbiz24.kr/"
-     },
-     {
-      "name": "소상공인24",
-      "url": "https://www.sbiz24.kr/"
-     }
-    ],
-    "end": "2026-12-18"
-   },
-   {
-    "name": "🔥 에너지바우처 신규 신청 (~12/31)",
-    "when": "급여 수급 세대 중 노인·영유아·장애인·임산부 등 특성 기준 충족 가구 · 연 29만5,200원~70만1,300원 · 12월 말 2~3일 신청 중단 가능",
-    "place": "행정복지센터 / 복지로",
-    "links": [
-     {
-      "name": "복지로 신청",
-      "url": "https://www.bokjiro.go.kr/"
-     },
-     {
-      "name": "에너지바우처 안내",
-      "url": "https://www.energyv.or.kr/"
-     }
-    ],
-    "end": "2026-12-31"
-   },
-   {
-    "name": "🎭 문화누리카드 잔액 사용 (~12/31 23:59)",
-    "when": "남은 지원금은 국가 자동 반납·이월 불가 · 잔액 조회 누리집·앱·1544-3412",
-    "place": "문화누리카드 누리집",
-    "links": [
-     {
-      "name": "문화누리카드 누리집",
-      "url": "https://www.mnuri.kr/"
-     }
-    ],
-    "end": "2026-12-31"
-   }
-  ]
- },
- {
-  "date": "2026-12-12",
-  "permalink": "https://www.instagram.com/p/Dg03EA7AfgZ/",
-  "items": [
-   {
-    "name": "완도 반값여행 7차 (여행경비 50% 환급)",
-    "when": "[신청] 11.30(월) ~ 12.15(화)",
-    "place": "문화체육관광부·한국관광공사·완도군 · 전남",
-    "links": [
-     {
-      "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
-      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
-     }
-    ],
-    "end": "2026-12-15"
-   },
-   {
-    "name": "거창 반값여행 3차 (여행경비 50% 환급)",
-    "when": "[신청] 11.27(금) ~ 12.20(일)",
-    "place": "문화체육관광부·한국관광공사·거창군 · 경남",
-    "links": [
-     {
-      "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
-      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
-     }
-    ],
-    "end": "2026-12-20"
-   },
-   {
-    "name": "밀양 반값여행 8차 (여행경비 50% 환급)",
-    "when": "[신청] 12.7(월) ~ 12.21(월)",
-    "place": "문화체육관광부·한국관광공사·밀양시 · 경남",
-    "links": [
-     {
-      "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원) 지역 현황",
-      "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do"
-     },
-     {
-      "name": "SBS Biz(서플) 올해 마지막 반값여행 기사",
-      "url": "https://supple.kr/news/cmxawcak9pe5kdgw0bf6hzkow"
-     }
-    ],
-    "end": "2026-12-21"
    },
    {
     "name": "근로자 휴가지원 적립금 연말 사용 마감",
@@ -261,55 +164,6 @@
      {
       "name": "2026 근로자 휴가지원사업 모집 공고(한국관광공사)",
       "url": "https://vacation.visitkorea.or.kr/admin/vt/202601/4c0ee3d0-013f-4000-92cd-f497f3b92481.pdf"
-     }
-    ],
-    "end": "2026-12-31"
-   },
-   {
-    "name": "고향사랑기부 올해 세액공제 12/31 마감",
-    "when": "[신청]  ~ 12.31(목)",
-    "place": "행정안전부·각 지자체 · 전국",
-    "links": [
-     {
-      "name": "서울시 고향사랑기부제 안내",
-      "url": "https://news.seoul.go.kr/gov/archives/572559"
-     },
-     {
-      "name": "정책브리핑 고향사랑기부 세액공제 확대(2027년부터)",
-      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148969910"
-     },
-     {
-      "name": "강남구 고향사랑기부제 카드뉴스",
-      "url": "https://www.gangnam.go.kr/board/cardnews/1218/view.do?mid=fm0306"
-     }
-    ],
-    "end": "2026-12-31"
-   }
-  ]
- },
- {
-  "date": "2026-12-11",
-  "items": [
-   {
-    "name": "👶 경기 아이키움지원금 — 조부모 돌봄 월 최대 40만 원",
-    "when": "신청 마감 12/15(화) 18:00 · 경기민원24에서 '2027년 경기 아이키움지원금' 검색",
-    "place": "경기민원24 (gg24.gg.go.kr)",
-    "links": [
-     {
-      "name": "경기민원24 바로가기",
-      "url": "https://gg24.gg.go.kr/"
-     }
-    ],
-    "end": "2026-12-15"
-   },
-   {
-    "name": "💰 고향사랑기부제 위기브 — 10만 원 기부 순위 신청처",
-    "when": "무주·나주·아산 12/15까지 · 위기브에서 지자체명 검색",
-    "place": "위기브 (wegive.co.kr)",
-    "links": [
-     {
-      "name": "위기브 바로가기",
-      "url": "https://www.wegive.co.kr/"
      }
     ],
     "end": "2026-12-31"
@@ -325,36 +179,6 @@
      }
     ],
     "end": "2027-01-31"
-   }
-  ]
- },
- {
-  "date": "2026-12-07",
-  "permalink": "https://www.instagram.com/p/DgogZPoj7--/",
-  "items": [
-   {
-    "name": "갓생챌린지 4차 12/17(목)",
-    "when": "접수 12.8(화) 9:00 ~ 12.15(화)",
-    "place": "중랑구 · 사가정공원",
-    "links": [
-     {
-      "name": "공식 신청 페이지",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261205110832414193"
-     }
-    ],
-    "end": "2026-12-15"
-   },
-   {
-    "name": "북촌도락 : 동지, 작은 설의 하루",
-    "when": "접수 12.8(화) 14:00 ~ 12.11(금)",
-    "place": "종로구 · 북촌문화센터",
-    "links": [
-     {
-      "name": "공식 신청 페이지",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261126144726347159"
-     }
-    ],
-    "end": "2026-12-11"
    },
    {
     "name": "겨울방학 특강",
@@ -367,30 +191,6 @@
      }
     ],
     "end": "2027-01-22"
-   },
-   {
-    "name": "2026 물재생 즐겨찾기",
-    "when": "접수 12.10(목) 14:00 ~ 12.11(금)",
-    "place": "강서구 · 서울물재생체험관",
-    "links": [
-     {
-      "name": "공식 신청 페이지",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261201095850339042"
-     }
-    ],
-    "end": "2026-12-11"
-   },
-   {
-    "name": "12/19(토)~20(일) 서울어린이대공원 크리스마스 소품 클래스(트리 화분 / 글라스 아트 도어벨)",
-    "when": "접수 12.11(금) 10:00 ~ 12.18(금)",
-    "place": "광진구 · 서울어린이대공원 후문",
-    "links": [
-     {
-      "name": "공식 신청 페이지",
-      "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261130150406421882"
-     }
-    ],
-    "end": "2026-12-18"
    },
    {
     "name": "2027년 겨울방학 교육프로그램 우리는 박물관 학예연구사(중학생)",
