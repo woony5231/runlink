@@ -1,5 +1,34 @@
 [
  {
+  "date": "2026-12-26",
+  "items": [
+   {
+    "name": "🐰 에버랜드 먼작귀(치이카와) 홀리데이 위시 (~2027.3.24)",
+    "when": "2026.12.19~2027.3.24 · 10m 먼작귀 트리·5m 치이카와·가르마·토끼 조형물·분홍빛 회전목마 · 에버랜드 이용권 별도",
+    "place": "에버랜드 (글로벌페어 일대 등)",
+    "links": [
+     {
+      "name": "에버랜드 공식 안내 바로가기",
+      "url": "https://web.everland.com/pick/2026/holiday-wish/index.html"
+     }
+    ],
+    "end": "2027-03-24"
+   },
+   {
+    "name": "🎀 블루아카이브 제일복권 vol.4 (12/26 발매)",
+    "when": "일본 로손 등 12/26부터 순차 발매 · 1회 850엔 · 소진 시 종료 · 온라인 판매 1/5 17:00 시작 · 매장마다 발매 시기 상이",
+    "place": "일본 로손·미니스톱·호비숍 등",
+    "links": [
+     {
+      "name": "로손 공식 안내",
+      "url": "https://www.lawson.co.jp/lab/entertainment/art/20261222_kujibluearchive.html"
+     }
+    ],
+    "end": "2026-12-26"
+   }
+  ]
+ },
+ {
   "date": "2026-12-25",
   "items": [
    {
@@ -38,54 +67,6 @@
   "permalink": "https://www.instagram.com/p/DhTwkaUgWlc/",
   "items": [
    {
-    "name": "귀멸의 칼날 ~남매 혈귀~",
-    "when": "[일본 발매] 12.21(월) ~ 12.21(월)",
-    "place": "일본 발매 · 1회 850엔 (약 7,000원)",
-    "links": [
-     {
-      "name": "一番くじ 공식",
-      "url": "https://1kuji.com/products/kimetsu31"
-     }
-    ],
-    "end": "2026-12-21"
-   },
-   {
-    "name": "신 테니스의 왕자 -나는 위로 간다-",
-    "when": "[일본 발매] 12.24(목) ~ 12.24(목)",
-    "place": "일본 발매 · 1회 800엔 (약 6,600원)",
-    "links": [
-     {
-      "name": "一番くじ 공식",
-      "url": "https://1kuji.com/products/tenipuri4"
-     }
-    ],
-    "end": "2026-12-24"
-   },
-   {
-    "name": "포켓몬 30주년 ANNIVERSARY vol.2 (재판매)",
-    "when": "[일본 발매] 12.25(금) ~ 12.25(금)",
-    "place": "일본 발매 · 1회 750엔 (약 6,200원)",
-    "links": [
-     {
-      "name": "一番くじ 공식",
-      "url": "https://1kuji.com/products/pk30th_2-2"
-     }
-    ],
-    "end": "2026-12-25"
-   },
-   {
-    "name": "블루 아카이브 vol.4",
-    "when": "[일본 발매] 12.26(토) ~ 12.26(토)",
-    "place": "일본 발매 · 1회 850엔 (약 7,000원)",
-    "links": [
-     {
-      "name": "一番くじ 공식",
-      "url": "https://1kuji.com/products/bluearchive4"
-     }
-    ],
-    "end": "2026-12-26"
-   },
-   {
     "name": "해리 포터 ~Welcome to Hogwarts~",
     "when": "[일본 발매] 12.26(토) ~ 12.26(토)",
     "place": "일본 발매 · 1회 790엔 (약 6,500원)",
@@ -103,26 +84,6 @@
   "date": "2026-12-23",
   "permalink": "https://www.instagram.com/p/DhRIYf1gWyP/",
   "items": [
-   {
-    "name": "FORESTELLA CONCERT, BEYOND: EDGE OF LIGHT",
-    "when": "개막 12.24(목) ~ 12.25(금)",
-    "place": "킨텍스 (제2전시장 9홀)",
-    "links": [
-     {
-      "name": "네이버N예약",
-      "url": "https://booking.naver.com/booking/12/bizes/1808248"
-     },
-     {
-      "name": "예스24",
-      "url": "https://ticket.yes24.com/Perf/61127"
-     },
-     {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF306699"
-     }
-    ],
-    "end": "2026-12-25"
-   },
    {
     "name": "빨래",
     "when": "개막 12.25(금) ~ 12.27(일)",
@@ -146,22 +107,6 @@
      }
     ],
     "end": "2026-12-27"
-   },
-   {
-    "name": "무명전설 크리스마스 콘서트",
-    "when": "개막 12.25(금)",
-    "place": "수원컨벤션센터 (전시홀)",
-    "links": [
-     {
-      "name": "놀유니버스",
-      "url": "http://ticket.interpark.com/Ticket/Goods/GoodsInfo.asp?GoodsCode=26013136"
-     },
-     {
-      "name": "KOPIS 공연정보",
-      "url": "https://www.kopis.or.kr/por/db/pblprfr/pblprfrView.do?menuId=MNU_00020&mt20Id=PF301028"
-     }
-    ],
-    "end": "2026-12-25"
    },
    {
     "name": "THE BOYZ CONCERT: ZENERATION Ⅲ",
@@ -230,30 +175,6 @@
   "permalink": "https://www.instagram.com/reel/DhFJL1BJYLU/",
   "items": [
    {
-    "name": "🎄 경기 온잇 마켓 (수원, 12/19까지)",
-    "when": "12/18(금)~12/19(토) · 11:00~17:00, 단 이틀 · 소상공인 플리마켓, 체험, 버스킹",
-    "place": "경기융합타운 내 경기도담뜰 및 광장 (수원시 영통구 도청로 30) · 광교중앙역 3·4번 출구 지하 통로 연결",
-    "links": [
-     {
-      "name": "경기도청 공식 공지",
-      "url": "https://gnews.gg.go.kr/briefing/brief_gongbo_view.do?BS_CODE=S017&number=72307"
-     }
-    ],
-    "end": "2026-12-19"
-   },
-   {
-    "name": "💌 러브 액츄얼리 팝업 (삼청동, 12/20까지)",
-    "when": "~12/20(일) · 평일 14:00~20:00, 주말 11:00~18:00 · 영화 재개봉(12/23) 기념 굿즈, 포토존, 커피차, 룰렛",
-    "place": "서울 종로구 삼청동 서울미래유산 건물 '발레앤모델AI·이리자한복'",
-    "links": [
-     {
-      "name": "배급사 콘텐츠판다 공식 인스타그램",
-      "url": "https://www.instagram.com/contentspanda/"
-     }
-    ],
-    "end": "2026-12-20"
-   },
-   {
     "name": "⭐ 스타필드 고양 별빛 소원숲 (12/27까지)",
     "when": "~12/27(일) · 트리 100개와 8m 소원트리, 소원 카드, 크리스마스 마켓 · 인증샷 SNS 업로드 시 아크릴키링 (일 300명)",
     "place": "스타필드 고양 1층 센트럴 아트리움",
@@ -264,54 +185,6 @@
      }
     ],
     "end": "2026-12-27"
-   }
-  ]
- },
- {
-  "date": "2026-12-17",
-  "permalink": "https://www.instagram.com/reel/DhCip3FuGkY/",
-  "items": [
-   {
-    "name": "🍜 란마 1/2 ~중화 컬렉션~ 제일복권 (12/18 발매)",
-    "when": "일본 발매 2026-12-18 · 1회 790엔 · 온라인은 12/18 17:00부터",
-    "place": "이치방쿠지 공식숍 · 온라인 (국내 샵 입고 시점은 매장마다 달라요)",
-    "links": [
-     {
-      "name": "공식 페이지",
-      "url": "https://1kuji.com/products/ranma3"
-     }
-    ],
-    "end": "2026-12-18"
-   },
-   {
-    "name": "🐎 서러브레드 제1R 제일복권 (12/18 발매)",
-    "when": "일본 발매 2026-12-18 · 1회 850엔 · 온라인 판매는 12/25 11:00부터",
-    "place": "일본 발매 (국내 샵 입고 시점은 매장마다 달라요)",
-    "links": [
-     {
-      "name": "공식 페이지",
-      "url": "https://1kuji.com/products/jra"
-     }
-    ],
-    "end": "2026-12-18"
-   }
-  ]
- },
- {
-  "date": "2026-12-14",
-  "permalink": "https://www.instagram.com/reel/Dg6_FGVMphE/",
-  "items": [
-   {
-    "name": "🪄 해리포터 호그와트 특별전 얼리버드 (12/16 마감)",
-    "when": "전시 2026.12.17~2027.6.20 · 매일 10:00~19:00 (입장 마감 18:00) · 얼리버드 2차 31,500원 · 랜덤 키링 포함 · 얼리버드 표는 2027.1.31까지 사용",
-    "place": "더서울라이티움 (서울 성동구 서울숲2길 32-14, 갤러리아포레 지하 2층)",
-    "links": [
-     {
-      "name": "티켓링크 예매",
-      "url": "https://www.ticketlink.co.kr/product/66404"
-     }
-    ],
-    "end": "2026-12-16"
    }
   ]
  },
@@ -330,18 +203,6 @@
      }
     ],
     "end": "2026-12-31"
-   },
-   {
-    "name": "🏐 신인감독 김연경2 팝업 (12/16 종료)",
-    "when": "~12/16 · 입장 무료 · 네이버 사전예약 또는 현장 대기 · 입장 마감 운영 종료 30분 전",
-    "place": "더현대 서울 5층 웨이브 서울",
-    "links": [
-     {
-      "name": "네이버 예약 바로가기",
-      "url": "https://booking.naver.com/"
-     }
-    ],
-    "end": "2026-12-16"
    },
    {
     "name": "🏥 치이카와 클리닉 팝업 (사전예약 필수)",
