@@ -1,0 +1,71 @@
+{
+ "post_date": "2027-01-02",
+ "generated_at": "2027-01-01T20:46:42+09:00",
+ "items": [
+  {
+   "kind": "travel",
+   "name": "강진 반값여행 4차 (여행경비 50% 환급)",
+   "org": "문화체육관광부·한국관광공사·강진군",
+   "who": "강진 외 지역 거주 여행객",
+   "amount": "여행경비 50% 지역화폐 환급, 1인 최대 10만원(2인 이상 20만원), 청년 1인 14만원",
+   "apply_start": "2026-11-30",
+   "apply_end": "",
+   "use_end": "2027-01-03",
+   "how": "여행 하루 전까지 반값여행 페이지에서 사전 신청, 여행 후 7일 안에 정산 · 환급은 chak 앱(강진사랑상품권) · 예산 소진 시 조기 마감",
+   "region": "전남",
+   "sources": [
+    {
+     "name": "대한민국 구석구석 반값여행(지역사랑 휴가지원)지역 현황",
+     "url": "https://korean.visitkorea.or.kr/dgtourcard/tour50.do",
+     "date": "2026-12-24"
+    },
+    {
+     "name": "국제뉴스 2027년 반값여행 기사",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3787498",
+     "date": "2026-12-20"
+    }
+   ],
+   "verified": true
+  },
+  {
+   "kind": "local",
+   "name": "창원시티투어 겨울 야간 특별노선",
+   "org": "창원특례시",
+   "who": "누구나 (48개월 미만 무료)",
+   "amount": "성인 5,000원, 청소년 등 3,000원",
+   "apply_start": "",
+   "apply_end": "",
+   "use_end": "2027-01-31",
+   "how": "창원 만남의 광장 18:30 출발, 12~1월 매주 금·토 1회 · 창원시티투어 누리집 사전 예약",
+   "region": "경남",
+   "sources": [
+    {
+     "name": "브레이크뉴스 창원 시티투어버스 야간 특별노선",
+     "url": "http://breaknews.com/1255138",
+     "date": "2026-11-30"
+    }
+   ],
+   "verified": false
+  },
+  {
+   "kind": "local",
+   "name": "고창 시티투어 겨울 코레일 연계 상품",
+   "org": "고창군·코레일",
+   "who": "누구나",
+   "amount": "1인 29,500원(주요 관광지 입장료·식사 포함), 왕복 열차 운임 50% 할인",
+   "apply_start": "",
+   "apply_end": "",
+   "use_end": "",
+   "how": "정읍역 10:00 출발·17:30 도착 · 코레일 누리집 기차여행 > 지역별 여행상품에서 예약",
+   "region": "전북",
+   "sources": [
+    {
+     "name": "천지일보 고창 반값 기차여행·시티투어 기사",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3455343",
+     "date": "2026-12-07"
+    }
+   ],
+   "verified": false
+  }
+ ]
+}
